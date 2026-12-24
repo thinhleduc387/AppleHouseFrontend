@@ -1,0 +1,104 @@
+{
+  "block": "Block",
+  "locked": "locked",
+  "tab": {
+    "content": "Content",
+    "style": "Style"
+  },
+  "label": {
+    "backgroundImage": "Background Image",
+    "link": "Link",
+    "title": "Title",
+    "description": "Description",
+    "buttonText": "Button Text",
+    "flashSale": "Flash Sale",
+    "headerGradientFrom": "Header Gradient From",
+    "headerGradientTo": "Header Gradient To",
+    "headerText": "Header Text",
+    "accentColor": "Accent Color",
+    "pickIconFor": "Pick icon for:",
+    "titleColor": "Title Color",
+    "descriptionColor": "Description Color",
+    "buttonBg": "Button BG",
+    "buttonTextColor": "Button Text",
+    "align": "Align",
+    "diagonalPosition": "Diagonal Position",
+    "iconForHeader": "Icon for Header",
+    "iconForFalling": "Icon for Falling effect"
+  },
+  "icon": {
+    "header": "Header",
+    "falling": "Falling"
+  },
+  "align": {
+    "left": "Left",
+    "center": "Center",
+    "right": "Right"
+  },
+  "position": {
+    "start": "Start",
+    "middle": "Middle",
+    "end": "End"
+  },
+  "move": {
+    "title": "Move",
+    "rowUp": "Row ↑",
+    "rowDown": "Row ↓",
+    "blockLeft": "Block ←",
+    "blockRight": "Block →"
+  },
+  "action": {
+    "close": "Close",
+    "delete": "Delete",
+    "edit": "Edit"
+  },
+  "hint": {
+    "dragTitle": "Drag the header to move"
+  },
+  "pageTitle": "Page Builder - Homepage",
+  "pageSubtitle": "Edit the draft layout, publish when ready.",
+  "reset": "Reset to Published",
+  "saveDraft": "Save Draft",
+  "saving": "Saving...",
+  "publish": "Publish",
+  "loadingLayout": "Loading layout...",
+  "livePreview": "Live Preview (Draft)",
+  "maxBlockWarning": "Maximum 4 blocks in one row",
+  "lockedBlockWarning": "This block is locked, cannot delete",
+  "lockedRowWarning": "Row has locked blocks, cannot delete",
+  "saveSuccess": "Draft saved",
+  "saveError": "Failed to save draft",
+  "publishSuccess": "Layout published",
+  "publishError": "Publish failed",
+  "resetSuccess": "Reset to published layout",
+  "resetError": "Reset failed",
+  "loadError": "Unable to load layout",
+  "template": {
+    "quick": "Quick templates",
+    "active": "Active"
+  },
+  "iconGroup": {
+    "tet": "Tet/Lantern",
+    "festival": "Festival/Celebration",
+    "christmas": "Christmas",
+    "halloween": "Halloween",
+    "valentine": "Valentine",
+    "birthday": "Birthday"
+  },
+  "templateName": {
+    "tet1": "Tet 1",
+    "tet2": "Tet 2",
+    "tet3": "Tet 3",
+    "noel1": "Christmas 1",
+    "noel2": "Christmas 2",
+    "noel3": "Christmas 3"
+  },
+  "elementTree": "Element tree",
+  "addRow": "+ Row",
+  "addHero": "+ Hero",
+  "addCard": "+ Card",
+  "addBanner": "+ Banner",
+  "addFlashSale": "+ Flash Sale",
+  "rowLabel": "Row {{index}} ({{count}} blocks)",
+  "noBlocks": "No blocks yet"
+}

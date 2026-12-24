@@ -1,0 +1,13 @@
+{
+  "orderSuccessTitle": "Đặt hàng thành công!",
+  "orderSuccessMessage": "Cảm ơn bạn đã đặt hàng. Chúng tôi sẽ xử lý đơn hàng của bạn trong thời gian sớm nhất.",
+  "emailNotification": "Chú ý: Thông tin chi tiết về đơn hàng đã được gửi qua mail.",
+  "orderInfo": "Thông tin đơn hàng",
+  "orderIdLabel": "Mã đơn hàng #",
+  "statusLabel": "Trạng thái",
+  "statusConfirmed": "Đã xác nhận",
+  "handoverLabel": "Bước tiếp theo",
+  "handoverMessage": "Đơn hàng sẽ được bàn giao cho đơn vị vận chuyển trong thời gian sớm nhất. Bạn có thể xem trạng thái khi mã vận đơn được tạo.",
+  "continueShopping": "Tiếp tục mua sắm",
+  "viewOrderDetails": "Xem chi tiết đơn hàng"
+}

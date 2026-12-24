@@ -1,0 +1,18 @@
+{
+  "aiAssistant": "AI Assistant",
+  "inputPlaceholder": "Enter chat content",
+  "sendButton": "Send",
+  "aiDisclaimer": "Integrated with artificial intelligence, information is for reference only",
+  "aiProcessing": "AI is processing...",
+  "viewProducts": "View products",
+  "relatedProducts": "Related Products",
+  "noProductsFound": "Products will be displayed here when found...",
+  "errorMessage": "Sorry, an error occurred. Please try again later.",
+  "clearHistory": "Clear history",
+  "confirmClearHistory": "Confirm clear history",
+  "clearHistoryWarning": "Are you sure you want to clear all chat history? This action cannot be undone.",
+  "cancel": "Cancel",
+  "delete": "Delete",
+  "historyClearedSuccess": "Chat history cleared successfully",
+  "welcomeMessage": "Hello! I'm the shop's AI assistant. How can I help you?"
+}

@@ -1,0 +1,35 @@
+{
+  "title": "Messages",
+  "support": "Support",
+  "search": "Search...",
+  "loadingRooms": "Loading conversations...",
+  "noConversation": "No conversations found",
+  "tryAnotherKeyword": "Try another keyword",
+  "you": "You",
+  "sentImage": "Sent an image",
+  "welcome": "Welcome to Chat",
+  "welcomeHint": "Select a conversation from the list to start messaging with customers",
+  "active": "Active",
+  "online": "Online",
+  "loadingMessages": "Loading messages...",
+  "noMessages": "No messages yet",
+  "startChatHint": "Start the conversation!",
+  "placeholder": "Type a message...",
+  "uploading": "Uploading...",
+  "addImage": "Add images",
+  "uploadFromDevice": "Upload from device",
+  "uploadFromUrl": "Upload from URL",
+  "urlPlaceholder": "Enter image URLs (one per line)...",
+  "addUrl": "Add URL",
+  "time": {
+    "justNow": "Just now",
+    "minutesAgo": "{{count}} minutes ago",
+    "hoursAgo": "{{count}} hours ago",
+    "daysAgo": "{{count}} days ago"
+  },
+  "error": {
+    "urlRequired": "Please enter at least one image URL.",
+    "invalidUrl": "Some URLs are not valid images:",
+    "uploadFailed": "Failed to upload image, please try again!"
+  }
+}

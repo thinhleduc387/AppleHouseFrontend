@@ -1,0 +1,19 @@
+
+.flash-sale-track::-webkit-scrollbar {
+  display: none;
+}
+
+.flash-sale-track {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.home-row {
+  max-height: none;
+}
+
+@media (min-width: 768px) {
+  .home-row {
+    max-height: var(--row-max-height, none);
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "block": "Block",
+  "locked": "đang khóa",
+  "tab": {
+    "content": "Nội dung",
+    "style": "Style"
+  },
+  "label": {
+    "backgroundImage": "Ảnh nền",
+    "link": "Link",
+    "title": "Tiêu đề",
+    "description": "Mô tả",
+    "buttonText": "Nút",
+    "flashSale": "Flash Sale",
+    "headerGradientFrom": "Màu header từ",
+    "headerGradientTo": "Màu header đến",
+    "headerText": "Màu chữ header",
+    "accentColor": "Màu nhấn",
+    "pickIconFor": "Chọn icon cho:",
+    "titleColor": "Màu tiêu đề",
+    "descriptionColor": "Màu mô tả",
+    "buttonBg": "Nền nút",
+    "buttonTextColor": "Chữ nút",
+    "align": "Căn lề",
+    "diagonalPosition": "Vị trí chéo",
+    "iconForHeader": "Icon cho Header",
+    "iconForFalling": "Icon cho hiệu ứng rơi"
+  },
+  "icon": {
+    "header": "Header",
+    "falling": "Rơi"
+  },
+  "align": {
+    "left": "Trái",
+    "center": "Giữa",
+    "right": "Phải"
+  },
+  "position": {
+    "start": "Đầu",
+    "middle": "Giữa",
+    "end": "Cuối"
+  },
+  "move": {
+    "title": "Di chuyển",
+    "rowUp": "Row ↑",
+    "rowDown": "Row ↓",
+    "blockLeft": "Block ←",
+    "blockRight": "Block →"
+  },
+  "action": {
+    "close": "Đóng",
+    "delete": "Xóa",
+    "edit": "Sửa"
+  },
+  "hint": {
+    "dragTitle": "Nhấn kéo tiêu đề để di chuyển"
+  },
+  "pageTitle": "Page Builder - Trang chủ",
+  "pageSubtitle": "Chỉnh sửa layout draft, publish khi sẵn sàng.",
+  "reset": "Reset theo bản published",
+  "saveDraft": "Lưu draft",
+  "saving": "Đang lưu...",
+  "publish": "Publish",
+  "loadingLayout": "Đang tải layout...",
+  "livePreview": "Xem thử (Draft)",
+  "maxBlockWarning": "Tối đa 4 block trong một hàng",
+  "lockedBlockWarning": "Block đang khóa, không thể xóa",
+  "lockedRowWarning": "Hàng có block locked, không thể xóa",
+  "saveSuccess": "Đã lưu draft",
+  "saveError": "Lưu draft thất bại",
+  "publishSuccess": "Đã publish layout",
+  "publishError": "Publish thất bại",
+  "resetSuccess": "Reset theo published",
+  "resetError": "Reset thất bại",
+  "loadError": "Không tải được layout",
+  "template": {
+    "quick": "Template nhanh",
+    "active": "Đang dùng"
+  },
+  "iconGroup": {
+    "tet": "Tết/đèn lồng",
+    "festival": "Lễ hội/chúc mừng",
+    "christmas": "Giáng sinh",
+    "halloween": "Halloween",
+    "valentine": "Valentine",
+    "birthday": "Sinh nhật"
+  },
+  "templateName": {
+    "tet1": "Tết 1",
+    "tet2": "Tết 2",
+    "tet3": "Tết 3",
+    "noel1": "Noel 1",
+    "noel2": "Noel 2",
+    "noel3": "Noel 3"
+  },
+  "elementTree": "Cây phần tử",
+  "addRow": "+ Hàng",
+  "addHero": "+ Hero",
+  "addCard": "+ Thẻ",
+  "addBanner": "+ Banner",
+  "addFlashSale": "+ Flash Sale",
+  "rowLabel": "Hàng {{index}} ({{count}} block)",
+  "noBlocks": "Chưa có block nào"
+}

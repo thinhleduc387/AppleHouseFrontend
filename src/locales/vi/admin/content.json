@@ -1,0 +1,31 @@
+{
+  "pageTitle": "Trang nội dung",
+  "pageSubtitle": "Chỉnh sửa nội dung pháp lý và hướng dẫn hiển thị cho khách hàng.",
+  "sectionLabel": "Quản lý nội dung",
+  "saving": "Đang lưu...",
+  "saveSuccess": "Lưu nội dung thành công.",
+  "saveError": "Không thể lưu nội dung.",
+  "loadError": "Không thể tải nội dung hiện tại.",
+  "back": "Quay lại",
+  "save": "Lưu nội dung",
+  "notFoundTitle": "Trang nội dung không tồn tại.",
+  "notFoundDesc": "Vui lòng kiểm tra liên kết hoặc quay lại.",
+  "placeholder": "Nhập nội dung, định dạng chữ, thêm ảnh hoặc liên kết...",
+  "note": "Nội dung sẽ được lưu dạng HTML và hiển thị trực tiếp trên trang người dùng.",
+  "generalTerms": {
+    "title": "Điều kiện giao dịch chung",
+    "hint": "Thiết lập các điều kiện áp dụng cho mọi giao dịch với khách hàng."
+  },
+  "purchaseGuide": {
+    "title": "Hướng dẫn mua hàng",
+    "hint": "Hướng dẫn từng bước mua hàng, thanh toán và nhận hàng."
+  },
+  "personalDataPolicy": {
+    "title": "Chính sách xử lý dữ liệu cá nhân",
+    "hint": "Mô tả cách thu thập, sử dụng và bảo vệ dữ liệu cá nhân."
+  },
+  "commentRules": {
+    "title": "Quy định đăng bình luận",
+    "hint": "Quy tắc đăng tải, kiểm duyệt và xử lý vi phạm bình luận."
+  }
+}

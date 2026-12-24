@@ -1,0 +1,76 @@
+{
+  "pageTitle": "Quản lý Role & Permission",
+  "pageSubtitle": "Tạo, cập nhật và kiểm soát quyền hệ thống.",
+  "createRole": "Tạo role mới",
+  "stats": {
+    "totalRoles": "Tổng role",
+    "totalPermissions": "Tổng quyền",
+    "avgPermissions": "Quyền trung bình",
+    "rolesWithPermissions": "Role đang hoạt động"
+  },
+  "searchPlaceholder": "Tìm kiếm role theo tên hoặc mô tả...",
+  "filter": {
+    "all": "Tất cả ({{count}})",
+    "active": "Hoạt động ({{count}})",
+    "empty": "Trống ({{count}})",
+    "clear": "Xóa bộ lọc",
+    "showing": "Hiển thị {{shown}} / {{total}} role"
+  },
+  "roleSection": {
+    "title": "Quản lý role",
+    "subtitle": "Quản lý và cấu hình role hệ thống"
+  },
+  "empty": {
+    "noRolesTitle": "Chưa có role",
+    "noRolesDesc": "Bắt đầu bằng cách tạo role đầu tiên để quản lý quyền.",
+    "createFirst": "Tạo role đầu tiên",
+    "noResultsTitle": "Không tìm thấy role",
+    "noResultsDesc": "Hãy điều chỉnh bộ lọc hoặc tìm kiếm."
+  },
+  "roleCard": {
+    "noPermissions": "Chưa có quyền",
+    "descFallback": "Chưa có mô tả",
+    "permission": "{{count}} quyền",
+    "permissions": "{{count}} quyền",
+    "view": "Xem chi tiết",
+    "delete": "Xóa role"
+  },
+  "modal": {
+    "addTitle": "Thêm role mới",
+    "name": "Tên role",
+    "namePlaceholder": "Nhập tên role...",
+    "description": "Mô tả",
+    "descriptionPlaceholder": "Nhập mô tả role...",
+    "create": "Tạo role",
+    "cancel": "Hủy"
+  },
+  "deleteModal": {
+    "title": "Xác nhận xóa",
+    "message": "Bạn có chắc chắn muốn xóa role \"{{name}}\"?",
+    "warning": "Hành động này không thể hoàn tác.",
+    "confirm": "Xóa",
+    "cancel": "Hủy"
+  },
+  "details": {
+    "title": "Chi tiết role",
+    "save": "Lưu thay đổi",
+    "id": "ID",
+    "permissions": "Danh sách quyền",
+    "addPermission": "Thêm quyền",
+    "addNew": "Thêm quyền mới",
+    "resource": "Tài nguyên",
+    "actions": "Hành động",
+    "cancel": "Hủy",
+    "add": "Thêm",
+    "toastSaveSuccess": "Lưu thành công",
+    "toastSaveError": "Lưu thất bại",
+    "selectResourceActions": "Vui lòng chọn tài nguyên và ít nhất một hành động"
+  },
+  "toast": {
+    "createSuccess": "Tạo role thành công",
+    "createError": "Tạo role thất bại",
+    "deleteSuccess": "Đã xóa role",
+    "updateSuccess": "Cập nhật role thành công",
+    "updateError": "Cập nhật role thất bại"
+  }
+}

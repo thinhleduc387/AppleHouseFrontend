@@ -1,0 +1,20 @@
+{
+  "about": "Giới thiệu",
+  "contact": "Liên hệ",
+  "settings": "Cài đặt",
+  "theme": "Giao diện",
+  "language": "Ngôn ngữ",
+  "noSubCategory": "Không có danh mục con",
+  "welcomeBack": "Chào mừng bạn trở lại",
+  "menuSearchPlaceholder": "Tìm kiếm danh mục, thương hiệu...",
+  "categoriesTitle": "Danh mục",
+  "quickCart": "Giỏ hàng",
+  "quickOrders": "Tra cứu đơn",
+  "noCategories": "Danh mục sẽ sớm có mặt.",
+  "accessDeniedTitle": "Không có quyền truy cập",
+  "accessDeniedMessage": "Xin lỗi, bạn không có quyền truy cập trang này. Vui lòng liên hệ quản trị viên nếu bạn cho rằng đây là lỗi.",
+  "backHome": "Về trang chủ",
+  "notFoundTitle": "Không tìm thấy trang",
+  "notFoundLead": "Trang bạn đang tìm kiếm không tồn tại hoặc đã được di chuyển.",
+  "notFoundHint": "Vui lòng kiểm tra lại đường dẫn hoặc quay về trang chủ để tiếp tục mua sắm."
+}

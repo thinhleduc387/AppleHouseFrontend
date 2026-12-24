@@ -1,0 +1,105 @@
+{
+  "pageTitle": "User Level Management",
+  "pageSubtitle": "Create and manage membership tiers and their benefits.",
+  "createLevel": "Create new level",
+  "viewGrid": "Grid",
+  "viewList": "List",
+  "stats": {
+    "totalLevels": "Total levels",
+    "activeLevels": "Active levels",
+    "totalBenefits": "Total benefits"
+  },
+  "loading": "Loading data...",
+  "noLevelTitle": "No levels yet",
+  "noLevelSubtitle": "Start by creating the first level for your system.",
+  "createFirst": "Create first level",
+  "status": {
+    "active": "Active",
+    "inactive": "Inactive"
+  },
+  "ordersRequired": "Orders",
+  "spendingRequired": "Spending",
+  "benefitsCount": "Benefits",
+  "benefitList": "Benefit list",
+  "noBenefits": "No benefits yet",
+  "addBenefits": "Add benefits",
+  "manage": "Manage",
+  "edit": "Edit",
+  "delete": "Delete",
+  "deleteTitle": "Delete level",
+  "deleteMessage": "Are you sure you want to delete level {{name}}? This action cannot be undone.",
+  "confirm": "Confirm",
+  "cancel": "Cancel",
+  "cardLevel": "Level {{num}}",
+  "colors": {
+    "silver": "Silver",
+    "gold": "Gold",
+    "purple": "Purple",
+    "blue": "Blue",
+    "red": "Red",
+    "green": "Green",
+    "pink": "Pink"
+  },
+  "toast": {
+    "createSuccess": "Level created successfully",
+    "updateSuccess": "Level updated successfully",
+    "deleteSuccess": "Level deleted successfully",
+    "error": "An error occurred, please try again"
+  },
+  "buttons": {
+    "save": "Save",
+    "close": "Close"
+  },
+  "modal": {
+    "createTitle": "Create level",
+    "editTitle": "Edit level",
+    "levelNumber": "Level number",
+    "name": "Name",
+    "displayName": "Display name",
+    "orders": "Minimum orders",
+    "money": "Minimum spending (VND)",
+    "icon": "Icon",
+    "color": "Color",
+    "isActive": "Active",
+    "placeholder": {
+      "level": "1, 2, 3...",
+      "name": "Silver, Gold...",
+      "display": "Silver Member, Gold Member...",
+      "orders": "0",
+      "money": "0"
+    },
+    "error": {
+      "level": "Level number must be greater than 0",
+      "name": "Name is required",
+      "display": "Display name is required",
+      "orders": "Orders cannot be negative",
+      "money": "Amount cannot be negative"
+    }
+  },
+  "benefitModal": {
+    "title": "Manage benefits",
+    "current": "Current benefits ({{count}})",
+    "addFromTemplate": "Add from template",
+    "save": "Save changes",
+    "descriptionPlaceholder": "Custom description...",
+    "noDescription": "No description",
+    "categories": {
+      "discount": "Discount",
+      "shipping": "Shipping",
+      "voucher": "Voucher",
+      "support": "Support"
+    },
+    "valueType": {
+      "percentage": "Percentage (%)",
+      "multiplier": "Multiplier (x)",
+      "threshold": "Threshold (đ)",
+      "amount": "Amount (đ)",
+      "boolean": "Yes/No",
+      "json": "Custom"
+    },
+    "valueLabel": "Value",
+    "active": "Active",
+    "inactive": "Inactive",
+    "added": "Added"
+  }
+}

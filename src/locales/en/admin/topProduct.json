@@ -1,0 +1,23 @@
+{
+  "topProducts": "Top Products",
+  "subTitle": "Top-selling product statistics",
+  "roleAdmin": "Admin",
+  "roleManager": "Manager",
+  "refresh": "Refresh",
+  "refreshing": "Refreshing...",
+  "loading": "Loading data...",
+  "noDataTitle": "No data yet",
+  "noDataDesc": "No products have been sold. Please check back later!",
+  "topSalesByCategories": "Top Sales by Categories",
+  "categories": "Categories",
+  "active": "Active",
+  "totalRevenue": "Total revenue",
+  "fromAllCategories": "From all categories",
+  "soldLabel": "Sold",
+  "products": "Products",
+  "revenue": "Revenue",
+  "unknownCategory": "Unknown Category",
+  "productsCount": "{{count}} products",
+  "available": "Available",
+  "sold": "Sold"
+}

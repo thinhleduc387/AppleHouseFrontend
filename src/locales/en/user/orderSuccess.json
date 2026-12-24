@@ -1,0 +1,13 @@
+{
+  "orderSuccessTitle": "Order Placed Successfully!",
+  "orderSuccessMessage": "Thank you for your order. We will process your order as soon as possible.",
+  "emailNotification": "Note: Detailed order information has been sent to your email.",
+  "orderInfo": "Order Information",
+  "orderIdLabel": "Order ID #",
+  "statusLabel": "Status",
+  "statusConfirmed": "Confirmed",
+  "handoverLabel": "Next step",
+  "handoverMessage": "We’ll hand your order to the carrier shortly. You can track it once the shipment label is created.",
+  "continueShopping": "Continue Shopping",
+  "viewOrderDetails": "View Order Details"
+}

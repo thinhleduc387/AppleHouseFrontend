@@ -1,0 +1,105 @@
+{
+  "pageTitle": "Quản lý hạng User",
+  "pageSubtitle": "Tạo và quản lý các cấp bậc thành viên cùng quyền lợi.",
+  "createLevel": "Tạo Level mới",
+  "viewGrid": "Lưới",
+  "viewList": "Danh sách",
+  "stats": {
+    "totalLevels": "Tổng Levels",
+    "activeLevels": "Levels hoạt động",
+    "totalBenefits": "Tổng quyền lợi"
+  },
+  "loading": "Đang tải dữ liệu...",
+  "noLevelTitle": "Chưa có level nào",
+  "noLevelSubtitle": "Bắt đầu bằng cách tạo level đầu tiên cho hệ thống.",
+  "createFirst": "Tạo Level đầu tiên",
+  "status": {
+    "active": "Hoạt động",
+    "inactive": "Tạm ngưng"
+  },
+  "ordersRequired": "Đơn hàng",
+  "spendingRequired": "Chi tiêu",
+  "benefitsCount": "Quyền lợi",
+  "benefitList": "Danh sách quyền lợi",
+  "noBenefits": "Chưa có quyền lợi nào",
+  "addBenefits": "Thêm quyền lợi",
+  "manage": "Quản lý",
+  "edit": "Chỉnh sửa",
+  "delete": "Xóa",
+  "deleteTitle": "Xác nhận xóa",
+  "deleteMessage": "Bạn có chắc chắn muốn xóa level {{name}}? Hành động này không thể hoàn tác.",
+  "confirm": "Xác nhận",
+  "cancel": "Hủy",
+  "cardLevel": "Level {{num}}",
+  "colors": {
+    "silver": "Bạc",
+    "gold": "Vàng",
+    "purple": "Tím",
+    "blue": "Xanh",
+    "red": "Đỏ",
+    "green": "Xanh lá",
+    "pink": "Hồng"
+  },
+  "toast": {
+    "createSuccess": "Tạo level thành công",
+    "updateSuccess": "Cập nhật level thành công",
+    "deleteSuccess": "Xóa level thành công",
+    "error": "Có lỗi xảy ra, vui lòng thử lại"
+  },
+  "buttons": {
+    "save": "Lưu",
+    "close": "Đóng"
+  },
+  "modal": {
+    "createTitle": "Tạo Level",
+    "editTitle": "Chỉnh sửa Level",
+    "levelNumber": "Cấp bậc",
+    "name": "Tên cấp bậc",
+    "displayName": "Tên hiển thị",
+    "orders": "Số đơn hàng tối thiểu",
+    "money": "Số tiền tối thiểu (VNĐ)",
+    "icon": "Icon",
+    "color": "Màu",
+    "isActive": "Hoạt động",
+    "placeholder": {
+      "level": "1, 2, 3...",
+      "name": "Silver, Gold...",
+      "display": "Silver Member, Gold Member...",
+      "orders": "0",
+      "money": "0"
+    },
+    "error": {
+      "level": "Cấp bậc phải lớn hơn 0",
+      "name": "Tên cấp bậc không được để trống",
+      "display": "Tên hiển thị không được để trống",
+      "orders": "Số đơn hàng không được âm",
+      "money": "Số tiền không được âm"
+    }
+  },
+  "benefitModal": {
+    "title": "Quản lý quyền lợi",
+    "current": "Quyền lợi hiện tại ({{count}})",
+    "addFromTemplate": "Thêm từ template",
+    "save": "Lưu thay đổi",
+    "descriptionPlaceholder": "Mô tả tùy chỉnh...",
+    "noDescription": "Không có mô tả",
+    "categories": {
+      "discount": "Giảm giá",
+      "shipping": "Vận chuyển",
+      "voucher": "Voucher",
+      "support": "Hỗ trợ"
+    },
+    "valueType": {
+      "percentage": "Phần trăm (%)",
+      "multiplier": "Hệ số nhân (x)",
+      "threshold": "Ngưỡng (đ)",
+      "amount": "Số tiền (đ)",
+      "boolean": "Có/Không",
+      "json": "Tùy chỉnh"
+    },
+    "valueLabel": "Giá trị",
+    "active": "Hoạt động",
+    "inactive": "Tạm ngưng",
+    "added": "Đã thêm"
+  }
+}

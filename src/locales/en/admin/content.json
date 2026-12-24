@@ -1,0 +1,31 @@
+{
+  "pageTitle": "Content Pages",
+  "pageSubtitle": "Edit legal and guidance content shown to customers.",
+  "sectionLabel": "Content management",
+  "saving": "Saving...",
+  "saveSuccess": "Content saved successfully.",
+  "saveError": "Unable to save content.",
+  "loadError": "Unable to load current content.",
+  "back": "Go back",
+  "save": "Save content",
+  "notFoundTitle": "Content page not found.",
+  "notFoundDesc": "Please check the link or go back.",
+  "placeholder": "Write content, format text, add images or links...",
+  "note": "Content is stored as HTML and displayed directly on the user site.",
+  "generalTerms": {
+    "title": "General Terms of Transaction",
+    "hint": "Set the conditions that apply to all transactions with customers."
+  },
+  "purchaseGuide": {
+    "title": "Purchase Guide",
+    "hint": "Step-by-step instructions for purchasing, payment, and delivery."
+  },
+  "personalDataPolicy": {
+    "title": "Personal Data Policy",
+    "hint": "Describe how personal data is collected, used, and protected."
+  },
+  "commentRules": {
+    "title": "Comment Rules",
+    "hint": "Rules for posting, moderation, and handling violations."
+  }
+}

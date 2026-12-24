@@ -1,0 +1,110 @@
+@import "pages/_all.css";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --surface-color: #f6f7fb;
+  --card-color: #ffffff;
+  --muted-color: #f9fafb;
+  --text-primary: #111827;
+  --border-color: #e5e7eb;
+}
+
+.dark {
+  --surface-color: #0f172a;
+  --card-color: #0b1629;
+  --muted-color: #111827;
+  --text-primary: #e5e7eb;
+  --border-color: #1f2937;
+}
+
+.theme-surface {
+  background-color: var(--surface-color);
+  color: var(--text-primary);
+}
+
+.theme-card {
+  background-color: var(--card-color);
+  color: var(--text-primary);
+}
+
+.theme-muted {
+  background-color: var(--muted-color);
+  color: var(--text-primary);
+}
+
+.theme-border {
+  border-color: var(--border-color);
+}
+
+.chat-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: transparent transparent;
+}
+
+.chat-scroll:hover {
+  scrollbar-color: #60a5fa var(--surface-color);
+}
+
+.chat-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.chat-scroll::-webkit-scrollbar-thumb {
+  background-color: transparent;
+  border-radius: 9999px;
+}
+
+.chat-scroll:hover::-webkit-scrollbar-thumb {
+  background-color: #60a5fa;
+}
+
+.chat-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* Chat Page Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes slideInFromBottom {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+.animate-scaleIn {
+  animation: scaleIn 0.3s ease-in-out;
+}
+
+.animate-slideInFromBottom {
+  animation: slideInFromBottom 0.4s ease-out;
+}

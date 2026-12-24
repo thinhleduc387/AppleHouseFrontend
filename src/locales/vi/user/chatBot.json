@@ -1,0 +1,18 @@
+{
+  "aiAssistant": "Trợ lý AI",
+  "inputPlaceholder": "Nhập nội dung chat",
+  "sendButton": "Gửi",
+  "aiDisclaimer": "Tích hợp trí tuệ nhân tạo, thông tin mang tính tham khảo",
+  "aiProcessing": "AI đang xử lý...",
+  "viewProducts": "Xem sản phẩm",
+  "relatedProducts": "Sản phẩm liên quan",
+  "noProductsFound": "Các sản phẩm sẽ hiển thị ở đây khi được tìm thấy...",
+  "errorMessage": "Xin lỗi, có lỗi xảy ra. Vui lòng thử lại sau.",
+  "clearHistory": "Xóa lịch sử",
+  "confirmClearHistory": "Xác nhận xóa lịch sử",
+  "clearHistoryWarning": "Bạn có chắc chắn muốn xóa toàn bộ lịch sử chat? Hành động này không thể hoàn tác.",
+  "cancel": "Hủy",
+  "delete": "Xóa",
+  "historyClearedSuccess": "Đã xóa lịch sử chat thành công",
+  "welcomeMessage": "Xin chào! Mình là trợ lý AI của shop. Mình có thể giúp gì cho bạn?"
+}

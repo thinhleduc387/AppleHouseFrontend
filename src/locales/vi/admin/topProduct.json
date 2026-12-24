@@ -1,0 +1,23 @@
+{
+  "topProducts": "Sản phẩm hàng đầu",
+  "subTitle": "Thống kê sản phẩm bán chạy nhất",
+  "roleAdmin": "Admin",
+  "roleManager": "Quản lý",
+  "refresh": "Làm mới",
+  "refreshing": "Đang tải...",
+  "loading": "Đang tải dữ liệu...",
+  "noDataTitle": "Chưa có dữ liệu",
+  "noDataDesc": "Chưa có sản phẩm nào được bán. Hãy quay lại sau!",
+  "topSalesByCategories": "Doanh số hàng đầu theo danh mục",
+  "categories": "Danh mục",
+  "active": "Đang hoạt động",
+  "totalRevenue": "Tổng doanh thu",
+  "fromAllCategories": "Từ tất cả danh mục",
+  "soldLabel": "Đã bán",
+  "products": "Sản phẩm",
+  "revenue": "Doanh thu",
+  "unknownCategory": "Danh mục không xác định",
+  "productsCount": "{{count}} sản phẩm",
+  "available": "Còn hàng",
+  "sold": "Đã bán"
+}

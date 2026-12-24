@@ -1,0 +1,1860 @@
+{
+ "categories": [
+  {
+   "_id": "0000000000000000000003e8",
+   "category_name": "iPhone",
+   "category_slug": "iphone",
+   "category_description": "Danh muc iPhone",
+   "category_thumb": "",
+   "isPublished": true,
+   "children": []
+  },
+  {
+   "_id": "0000000000000000000003e9",
+   "category_name": "iPad",
+   "category_slug": "ipad",
+   "category_description": "Danh muc iPad",
+   "category_thumb": "",
+   "isPublished": true,
+   "children": []
+  },
+  {
+   "_id": "0000000000000000000003ea",
+   "category_name": "Mac",
+   "category_slug": "mac",
+   "category_description": "Danh muc Mac",
+   "category_thumb": "",
+   "isPublished": true,
+   "children": []
+  },
+  {
+   "_id": "0000000000000000000003eb",
+   "category_name": "Watch",
+   "category_slug": "watch",
+   "category_description": "Danh muc Watch",
+   "category_thumb": "",
+   "isPublished": true,
+   "children": []
+  },
+  {
+   "_id": "0000000000000000000003ec",
+   "category_name": "Loa",
+   "category_slug": "loa",
+   "category_description": "Danh muc Loa",
+   "category_thumb": "",
+   "isPublished": true,
+   "children": []
+  },
+  {
+   "_id": "0000000000000000000003ed",
+   "category_name": "Phu kien",
+   "category_slug": "phu-kien",
+   "category_description": "Danh muc Phu kien",
+   "category_thumb": "",
+   "isPublished": true,
+   "children": []
+  }
+ ],
+ "products": [
+  {
+   "_id": "000000000000000000000001",
+   "product_name": "iPhone 17 Pro Max 256GB",
+   "product_slug": "iphone-17-pro-max-256gb-1",
+   "product_thumb": "https://cdn.tgdd.vn/Products/Images/42/342679/s16/iphone-17-pro-max-cam-thumb-650x650.png",
+   "product_images": [
+    "https://cdn.tgdd.vn/Products/Images/42/342679/s16/iphone-17-pro-max-cam-thumb-650x650.png"
+   ],
+   "product_description": "iPhone (Apple)",
+   "product_category": [
+    "0000000000000000000003e8"
+   ],
+   "product_categoryName": "iPhone",
+   "product_brand": "iPhone (Apple)",
+   "product_price": {
+    "originalPrice": 37990000,
+    "priceAfterDiscount": 36090500,
+    "discount": 5
+   },
+   "product_ratingAverage": 4.9,
+   "product_quantity": 106,
+   "product_sold": 333,
+   "product_tags": [
+    "giam-gia"
+   ],
+   "isPublished": true,
+   "isDraft": false,
+   "createdAt": "2026-01-01T00:00:00.000Z",
+   "updatedAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+   "_id": "000000000000000000000002",
+   "product_name": "iPhone 17 Pro 256GB",
+   "product_slug": "iphone-17-pro-256gb-2",
+   "product_thumb": "https://cdn.tgdd.vn/Products/Images/42/342676/s16/iphone-17-pro-cam-thumb-650x650.png",
+   "product_images": [
+    "https://cdn.tgdd.vn/Products/Images/42/342676/s16/iphone-17-pro-cam-thumb-650x650.png"
+   ],
+   "product_description": "iPhone (Apple)",
+   "product_category": [
+    "0000000000000000000003e8"
+   ],
+   "product_categoryName": "iPhone",
+   "product_brand": "iPhone (Apple)",
+   "product_price": {
+    "originalPrice": 34990000,
+    "priceAfterDiscount": 34990000,
+    "discount": 0
+   },
+   "product_ratingAverage": 4.1,
+   "product_quantity": 142,
+   "product_sold": 48,
+   "product_tags": [
+    "moi"
+   ],
+   "isPublished": true,
+   "isDraft": false,
+   "createdAt": "2026-01-01T00:00:00.000Z",
+   "updatedAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+   "_id": "000000000000000000000003",
+   "product_name": "iPhone Air 256GB",
+   "product_slug": "iphone-air-256gb-3",
+   "product_thumb": "https://cdn.tgdd.vn/Products/Images/42/342670/s16/iphone-air-xanh-thumb_0-650x650.png",
+   "product_images": [
+    "https://cdn.tgdd.vn/Products/Images/42/342670/s16/iphone-air-xanh-thumb_0-650x650.png"
+   ],
+   "product_description": "iPhone (Apple)",
+   "product_category": [
+    "0000000000000000000003e8"
+   ],
+   "product_categoryName": "iPhone",
+   "product_brand": "iPhone (Apple)",
+   "product_price": {
+    "originalPrice": 31490000,
+    "priceAfterDiscount": 29915500,
+    "discount": 5
+   },
+   "product_ratingAverage": 4.6,
+   "product_quantity": 134,
+   "product_sold": 109,
+   "product_tags": [
+    "giam-gia"
+   ],
+   "isPublished": true,
+   "isDraft": false,
+   "createdAt": "2026-01-01T00:00:00.000Z",
+   "updatedAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+   "_id": "000000000000000000000004",
+   "product_name": "iPhone 17 256GB",
+   "product_slug": "iphone-17-256gb-4",
+   "product_thumb": "https://cdn.tgdd.vn/Products/Images/42/342667/s16/iphone-17-tim-thumb-650x650.png",
+   "product_images": [
+    "https://cdn.tgdd.vn/Products/Images/42/342667/s16/iphone-17-tim-thumb-650x650.png"
+   ],
+   "product_description": "iPhone (Apple)",
+   "product_category": [
+    "0000000000000000000003e8"
+   ],
+   "product_categoryName": "iPhone",
+   "product_brand": "iPhone (Apple)",
+   "product_price": {
+    "originalPrice": 24990000,
+    "priceAfterDiscount": 24990000,
+    "discount": 0
+   },
+   "product_ratingAverage": 4.1,
+   "product_quantity": 112,
+   "product_sold": 35,
+   "product_tags": [
+    "moi"
+   ],
+   "isPublished": true,
+   "isDraft": false,
+   "createdAt": "2026-01-01T00:00:00.000Z",
+   "updatedAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+   "_id": "000000000000000000000005",
+   "product_name": "iPhone 16 Pro Max 256GB",
+   "product_slug": "iphone-16-pro-max-256gb-5",
+   "product_thumb": "https://cdn.tgdd.vn/Products/Images/42/329149/s16/iphone-16-pro-max-titan-sa-mac-thumbnew-650x650.png",
+   "product_images": [
+    "https://cdn.tgdd.vn/Products/Images/42/329149/s16/iphone-16-pro-max-titan-sa-mac-thumbnew-650x650.png"
+   ],
+   "product_description": "iPhone (Apple)",
+   "product_category": [
+    "0000000000000000000003e8"
+   ],
+   "product_categoryName": "iPhone",
+   "product_brand": "iPhone (Apple)",
+   "product_price": {
+    "originalPrice": 30390000,
+    "priceAfterDiscount": 30390000,
+    "discount": 0
+   },
+   "product_ratingAverage": 4.1,
+   "product_quantity": 113,
+   "product_sold": 30,
+   "product_tags": [
+    "moi"
+   ],
+   "isPublished": true,
+   "isDraft": false,
+   "createdAt": "2026-01-01T00:00:00.000Z",
+   "updatedAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+   "_id": "000000000000000000000006",
+   "product_name": "iPhone 16 Pro 128GB",
+   "product_slug": "iphone-16-pro-128gb-6",
+   "product_thumb": "https://cdn.tgdd.vn/Products/Images/42/329143/s16/iphone-16-pro-sa-mac-650x650.png",
+   "product_images": [
+    "https://cdn.tgdd.vn/Products/Images/42/329143/s16/iphone-16-pro-sa-mac-650x650.png"
+   ],
+   "product_description": "iPhone (Apple)",
+   "product_category": [
+    "0000000000000000000003e8"
+   ],
+   "product_categoryName": "iPhone",
+   "product_brand": "iPhone (Apple)",
+   "product_price": {
+    "originalPrice": 25590000,
+    "priceAfterDiscount": 21751500,
+    "discount": 15
+   },
+   "product_ratingAverage": 4.1,
+   "product_quantity": 62,
+   "product_sold": 322,
+   "product_tags": [
+    "giam-gia"
+   ],
+   "isPublished": true,
+   "isDraft": false,
+   "createdAt": "2026-01-01T00:00:00.000Z",
+   "updatedAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+   "_id": "000000000000000000000007",
+   "product_name": "iPhone 16 Plus 128GB",
+   "product_slug": "iphone-16-plus-128gb-7",
+   "product_thumb": "https://cdn.tgdd.vn/Products/Images/42/329138/s16/iphone-16-plus-trang-thumb-650x650.png",
+   "product_images": [
+    "https://cdn.tgdd.vn/Products/Images/42/329138/s16/iphone-16-plus-trang-thumb-650x650.png"
+   ],
+   "product_description": "iPhone (Apple)",
+   "product_category": [
+    "0000000000000000000003e8"
+   ],
+   "product_categoryName": "iPhone",
+   "product_brand": "iPhone (Apple)",
+   "product_price": {
+    "originalPrice": 24890000,
+    "priceAfterDiscount": 19912000,
+    "discount": 20
+   },
+   "product_ratingAverage": 4.6,
+   "product_quantity": 20,
+   "product_sold": 295,
+   "product_tags": [
+    "giam-gia"
+   ],
+   "isPublished": true,
+   "isDraft": false,
+   "createdAt": "2026-01-01T00:00:00.000Z",
+   "updatedAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+   "_id": "000000000000000000000008",
+   "product_name": "iPhone 16 128GB",
+   "product_slug": "iphone-16-128gb-8",
+   "product_thumb": "https://cdn.tgdd.vn/Products/Images/42/329135/s16/ip16-thumb-1-650x650.png",
+   "product_images": [
+    "https://cdn.tgdd.vn/Products/Images/42/329135/s16/ip16-thumb-1-650x650.png"
+   ],
+   "product_description": "iPhone (Apple)",
+   "product_category": [
+    "0000000000000000000003e8"
+   ],
+   "product_categoryName": "iPhone",
+   "product_brand": "iPhone (Apple)",
+   "product_price": {
+    "originalPrice": 21290000,
+    "priceAfterDiscount": 18096500,
+    "discount": 15
+   },
+   "product_ratingAverage": 4.4,
+   "product_quantity": 61,
+   "product_sold": 23,
+   "product_tags": [
+    "giam-gia"
+   ],
+   "isPublished": true,
+   "isDraft": false,
+   "createdAt": "2026-01-01T00:00:00.000Z",
+   "updatedAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+   "_id": "000000000000000000000009",
+   "product_name": "iPhone 16e 128GB",
+   "product_slug": "iphone-16e-128gb-9",
+   "product_thumb": "https://cdn.tgdd.vn/Products/Images/42/334864/s16/iphone-16e-white-thumbtz-650x650.png",
+   "product_images": [
+    "https://cdn.tgdd.vn/Products/Images/42/334864/s16/iphone-16e-white-thumbtz-650x650.png"
+   ],
+   "product_description": "iPhone (Apple)",
+   "product_category": [
+    "0000000000000000000003e8"
+   ],
+   "product_categoryName": "iPhone",
+   "product_brand": "iPhone (Apple)",
+   "product_price": {
+    "originalPrice": 14990000,
+    "priceAfterDiscount": 12741500,
+    "discount": 15
+   },
+   "product_ratingAverage": 4.9,
+   "product_quantity": 79,
+   "product_sold": 214,
+   "product_tags": [
+    "giam-gia"
+   ],
+   "isPublished": true,
+   "isDraft": false,
+   "createdAt": "2026-01-01T00:00:00.000Z",
+   "updatedAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+   "_id": "00000000000000000000000a",
+   "product_name": "iPhone 15",
+   "product_slug": "iphone-15-10",
+   "product_thumb": "https://cdn.tgdd.vn/Products/Images/42/281570/s16/iphone-15-green-1-2-650x650.png",
+   "product_images": [
+    "https://cdn.tgdd.vn/Products/Images/42/281570/s16/iphone-15-green-1-2-650x650.png"
+   ],
+   "product_description": "iPhone (Apple)",
+   "product_category": [
+    "0000000000000000000003e8"
+   ],
+   "product_categoryName": "iPhone",
+   "product_brand": "iPhone (Apple)",
+   "product_price": {
+    "originalPrice": 17290000,
+    "priceAfterDiscount": 17290000,
+    "discount": 0
+   },
+   "product_ratingAverage": 4.5,
+   "product_quantity": 151,
+   "product_sold": 157,
+   "product_tags": [
+    "moi"
+   ],
+   "isPublished": true,
+   "isDraft": false,
+   "createdAt": "2026-01-01T00:00:00.000Z",
+   "updatedAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+   "_id": "00000000000000000000000b",
+   "product_name": "iPad A16 5G 128 GB",
+   "product_slug": "ipad-a16-5g-128-gb-11",
+   "product_thumb": "https://cdn.tgdd.vn/Products/Images/522/335311/s16/ipad-11-5g-yellow-thumb-650x650.png",
+   "product_images": [
+    "https://cdn.tgdd.vn/Products/Images/522/335311/s16/ipad-11-5g-yellow-thumb-650x650.png"
+   ],
+   "product_description": "iPad (Apple)",
+   "product_category": [
+    "0000000000000000000003e9"
+   ],
+   "product_categoryName": "iPad",
+   "product_brand": "iPad (Apple)",
+   "product_price": {
+    "originalPrice": 13890000,
+    "priceAfterDiscount": 11806500,
+    "discount": 15
+   },
+   "product_ratingAverage": 4.8,
+   "product_quantity": 51,
+   "product_sold": 52,
+   "product_tags": [
+    "giam-gia"
+   ],
+   "isPublished": true,
+   "isDraft": false,
+   "createdAt": "2026-01-01T00:00:00.000Z",
+   "updatedAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+   "_id": "00000000000000000000000c",
+   "product_name": "iPad A16 WiFi 128 GB",
+   "product_slug": "ipad-a16-wifi-128-gb-12",
+   "product_thumb": "https://cdn.tgdd.vn/Products/Images/522/335308/s16/ipad-11-wifi-yellow-thumb-650x650.png",
+   "product_images": [
+    "https://cdn.tgdd.vn/Products/Images/522/335308/s16/ipad-11-wifi-yellow-thumb-650x650.png"
+   ],
+   "product_description": "iPad (Apple)",
+   "product_category": [
+    "0000000000000000000003e9"
+   ],
+   "product_categoryName": "iPad",
+   "product_brand": "iPad (Apple)",
+   "product_price": {
+    "originalPrice": 9690000,
+    "priceAfterDiscount": 8236500,
+    "discount": 15
+   },
+   "product_ratingAverage": 4.6,
+   "product_quantity": 53,
+   "product_sold": 190,
+   "product_tags": [
+    "giam-gia"
+   ],
+   "isPublished": true,
+   "isDraft": false,
+   "createdAt": "2026-01-01T00:00:00.000Z",
+   "updatedAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+   "_id": "00000000000000000000000d",
+   "product_name": "iPad Air M3 13 inch 5G 128 GB",
+   "product_slug": "ipad-air-m3-13-inch-5g-128-gb-13",
+   "product_thumb": "https://cdn.tgdd.vn/Products/Images/522/335279/s16/ipad-air-m3-13-inch-5g-purple-thumb-650x650.png",
+   "product_images": [
+    "https://cdn.tgdd.vn/Products/Images/522/335279/s16/ipad-air-m3-13-inch-5g-purple-thumb-650x650.png"
+   ],
+   "product_description": "iPad (Apple)",
+   "product_category": [
+    "0000000000000000000003e9"
+   ],
+   "product_categoryName": "iPad",
+   "product_brand": "iPad (Apple)",
+   "product_price": {
+    "originalPrice": 25990000,
+    "priceAfterDiscount": 25990000,
+    "discount": 0
+   },
+   "product_ratingAverage": 4.5,
+   "product_quantity": 21,
+   "product_sold": 288,
+   "product_tags": [
+    "moi"
+   ],
+   "isPublished": true,
+   "isDraft": false,
+   "createdAt": "2026-01-01T00:00:00.000Z",
+   "updatedAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+   "_id": "00000000000000000000000e",
+   "product_name": "iPad Air M3 13 inch WiFi 128 GB",
+   "product_slug": "ipad-air-m3-13-inch-wifi-128-gb-14",
+   "product_thumb": "https://cdn.tgdd.vn/Products/Images/522/335275/s16/ipad-air-m3-13-inch-wifi-purple-thumb-650x650.png",
+   "product_images": [
+    "https://cdn.tgdd.vn/Products/Images/522/335275/s16/ipad-air-m3-13-inch-wifi-purple-thumb-650x650.png"
+   ],
+   "product_description": "iPad (Apple)",
+   "product_category": [
+    "0000000000000000000003e9"
+   ],
+   "product_categoryName": "iPad",
+   "product_brand": "iPad (Apple)",
+   "product_price": {
+    "originalPrice": 21890000,
+    "priceAfterDiscount": 21890000,
+    "discount": 0
+   },
+   "product_ratingAverage": 4.6,
+   "product_quantity": 132,
+   "product_sold": 348,
+   "product_tags": [
+    "moi"
+   ],
+   "isPublished": true,
+   "isDraft": false,
+   "createdAt": "2026-01-01T00:00:00.000Z",
+   "updatedAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+   "_id": "00000000000000000000000f",
+   "product_name": "iPad Air M3 11 inch 5G 128 GB",
+   "product_slug": "ipad-air-m3-11-inch-5g-128-gb-15",
+   "product_thumb": "https://cdn.tgdd.vn/Products/Images/522/335271/s16/ipad-air-m3-11-inch-5g-gray-thumb-650x650.png",
+   "product_images": [
+    "https://cdn.tgdd.vn/Products/Images/522/335271/s16/ipad-air-m3-11-inch-5g-gray-thumb-650x650.png"
+   ],
+   "product_description": "iPad (Apple)",
+   "product_category": [
+    "0000000000000000000003e9"
+   ],
+   "product_categoryName": "iPad",
+   "product_brand": "iPad (Apple)",
+   "product_price": {
+    "originalPrice": 20590000,
+    "priceAfterDiscount": 17501500,
+    "discount": 15
+   },
+   "product_ratingAverage": 4.4,
+   "product_quantity": 85,
+   "product_sold": 238,
+   "product_tags": [
+    "giam-gia"
+   ],
+   "isPublished": true,
+   "isDraft": false,
+   "createdAt": "2026-01-01T00:00:00.000Z",
+   "updatedAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+   "_id": "000000000000000000000010",
+   "product_name": "iPad Air M3 11 inch WiFi 128 GB",
+   "product_slug": "ipad-air-m3-11-inch-wifi-128-gb-16",
+   "product_thumb": "https://cdn.tgdd.vn/Products/Images/522/335267/s16/ipad-air-m3-11-inch-wifi-blue-thumb-650x650.png",
+   "product_images": [
+    "https://cdn.tgdd.vn/Products/Images/522/335267/s16/ipad-air-m3-11-inch-wifi-blue-thumb-650x650.png"
+   ],
+   "product_description": "iPad (Apple)",
+   "product_category": [
+    "0000000000000000000003e9"
+   ],
+   "product_categoryName": "iPad",
+   "product_brand": "iPad (Apple)",
+   "product_price": {
+    "originalPrice": 16490000,
+    "priceAfterDiscount": 14016500,
+    "discount": 15
+   },
+   "product_ratingAverage": 4.9,
+   "product_quantity": 97,
+   "product_sold": 153,
+   "product_tags": [
+    "giam-gia"
+   ],
+   "isPublished": true,
+   "isDraft": false,
+   "createdAt": "2026-01-01T00:00:00.000Z",
+   "updatedAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+   "_id": "000000000000000000000011",
+   "product_name": "iPad mini 7 5G",
+   "product_slug": "ipad-mini-7-5g-17",
+   "product_thumb": "https://cdn.tgdd.vn/Products/Images/522/331232/s16/ipad-mini-7-5g-starlight-thumbtz-650x650.png",
+   "product_images": [
+    "https://cdn.tgdd.vn/Products/Images/522/331232/s16/ipad-mini-7-5g-starlight-thumbtz-650x650.png"
+   ],
+   "product_description": "iPad (Apple)",
+   "product_category": [
+    "0000000000000000000003e9"
+   ],
+   "product_categoryName": "iPad",
+   "product_brand": "iPad (Apple)",
+   "product_price": {
+    "originalPrice": 17690000,
+    "priceAfterDiscount": 17690000,
+    "discount": 0
+   },
+   "product_ratingAverage": 4.8,
+   "product_quantity": 183,
+   "product_sold": 399,
+   "product_tags": [
+    "moi"
+   ],
+   "isPublished": true,
+   "isDraft": false,
+   "createdAt": "2026-01-01T00:00:00.000Z",
+   "updatedAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+   "_id": "000000000000000000000012",
+   "product_name": "iPad mini 7 WiFi",
+   "product_slug": "ipad-mini-7-wifi-18",
+   "product_thumb": "https://cdn.tgdd.vn/Products/Images/522/331229/s16/ipad-mini-7-wifi-purple-thumbtz-650x650.png",
+   "product_images": [
+    "https://cdn.tgdd.vn/Products/Images/522/331229/s16/ipad-mini-7-wifi-purple-thumbtz-650x650.png"
+   ],
+   "product_description": "iPad (Apple)",
+   "product_category": [
+    "0000000000000000000003e9"
+   ],
+   "product_categoryName": "iPad",
+   "product_brand": "iPad (Apple)",
+   "product_price": {
+    "originalPrice": 13590000,
+    "priceAfterDiscount": 13590000,
+    "discount": 0
+   },
+   "product_ratingAverage": 4.1,
+   "product_quantity": 81,
+   "product_sold": 268,
+   "product_tags": [
+    "moi"
+   ],
+   "isPublished": true,
+   "isDraft": false,
+   "createdAt": "2026-01-01T00:00:00.000Z",
+   "updatedAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+   "_id": "000000000000000000000013",
+   "product_name": "iPad Pro M4 13 inch Nano WiFi",
+   "product_slug": "ipad-pro-m4-13-inch-nano-wifi-19",
+   "product_thumb": "https://cdn.tgdd.vn/Products/Images/522/325661/s16/ipad-pro-13-inch-wifi-nano-silver-650x650.png",
+   "product_images": [
+    "https://cdn.tgdd.vn/Products/Images/522/325661/s16/ipad-pro-13-inch-wifi-nano-silver-650x650.png"
+   ],
+   "product_description": "iPad (Apple)",
+   "product_category": [
+    "0000000000000000000003e9"
+   ],
+   "product_categoryName": "iPad",
+   "product_brand": "iPad (Apple)",
+   "product_price": {
+    "originalPrice": 65290000,
+    "priceAfterDiscount": 58761000,
+    "discount": 10
+   },
+   "product_ratingAverage": 4.9,
+   "product_quantity": 191,
+   "product_sold": 229,
+   "product_tags": [
+    "giam-gia"
+   ],
+   "isPublished": true,
+   "isDraft": false,
+   "createdAt": "2026-01-01T00:00:00.000Z",
+   "updatedAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+   "_id": "000000000000000000000014",
+   "product_name": "iPad Pro M4 13 inch 5G 256 GB",
+   "product_slug": "ipad-pro-m4-13-inch-5g-256-gb-20",
+   "product_thumb": "https://cdn.tgdd.vn/Products/Images/522/325534/s16/ipad-pro-13-inch-5g-silver-650x650.png",
+   "product_images": [
+    "https://cdn.tgdd.vn/Products/Images/522/325534/s16/ipad-pro-13-inch-5g-silver-650x650.png"
+   ],
+   "product_description": "iPad (Apple)",
+   "product_category": [
+    "0000000000000000000003e9"
+   ],
+   "product_categoryName": "iPad",
+   "product_brand": "iPad (Apple)",
+   "product_price": {
+    "originalPrice": 40690000,
+    "priceAfterDiscount": 38655500,
+    "discount": 5
+   },
+   "product_ratingAverage": 4.6,
+   "product_quantity": 23,
+   "product_sold": 60,
+   "product_tags": [
+    "giam-gia"
+   ],
+   "isPublished": true,
+   "isDraft": false,
+   "createdAt": "2026-01-01T00:00:00.000Z",
+   "updatedAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+   "_id": "000000000000000000000015",
+   "product_name": "MacBook Air 13 inch M4 16GB/256GB Sạc 70W",
+   "product_slug": "macbook-air-13-inch-m4-16gb-256gb-sac-70w-21",
+   "product_thumb": "https://cdnv2.tgdd.vn/mwg-static/topzone/Products/Images/44/342024/macbook-air-13-inch-m4-16gb-256gb-sac-70w-xanh-den-thumb-638903417001618599-650x650.png",
+   "product_images": [
+    "https://cdnv2.tgdd.vn/mwg-static/topzone/Products/Images/44/342024/macbook-air-13-inch-m4-16gb-256gb-sac-70w-xanh-den-thumb-638903417001618599-650x650.png"
+   ],
+   "product_description": "MacBook",
+   "product_category": [
+    "0000000000000000000003ea"
+   ],
+   "product_categoryName": "Mac",
+   "product_brand": "MacBook",
+   "product_price": {
+    "originalPrice": 25990000,
+    "priceAfterDiscount": 22091500,
+    "discount": 15
+   },
+   "product_ratingAverage": 4.4,
+   "product_quantity": 198,
+   "product_sold": 175,
+   "product_tags": [
+    "giam-gia"
+   ],
+   "isPublished": true,
+   "isDraft": false,
+   "createdAt": "2026-01-01T00:00:00.000Z",
+   "updatedAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+   "_id": "000000000000000000000016",
+   "product_name": "Mac Studio M3 Ultra 256GB/1TB",
+   "product_slug": "mac-studio-m3-ultra-256gb-1tb-22",
+   "product_thumb": "https://cdn.tgdd.vn/Products/Images/5698/335385/s16/mac-studio-m3-ultra-256gb-1tb-thumb-70-650x650.png",
+   "product_images": [
+    "https://cdn.tgdd.vn/Products/Images/5698/335385/s16/mac-studio-m3-ultra-256gb-1tb-thumb-70-650x650.png"
+   ],
+   "product_description": "Apple",
+   "product_category": [
+    "0000000000000000000003ea"
+   ],
+   "product_categoryName": "Mac",
+   "product_brand": "Apple",
+   "product_price": {
+    "originalPrice": 152890000,
+    "priceAfterDiscount": 152890000,
+    "discount": 0
+   },
+   "product_ratingAverage": 4.9,
+   "product_quantity": 112,
+   "product_sold": 20,
+   "product_tags": [
+    "moi"
+   ],
+   "isPublished": true,
+   "isDraft": false,
+   "createdAt": "2026-01-01T00:00:00.000Z",
+   "updatedAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+   "_id": "000000000000000000000017",
+   "product_name": "Mac Studio M3 Ultra 96GB/1TB",
+   "product_slug": "mac-studio-m3-ultra-96gb-1tb-23",
+   "product_thumb": "https://cdnv2.tgdd.vn/mwg-static/topzone/Products/Images/5698/335383/mac-studio-m3-ultra-96gb-1tb-070325-043409-028-650x650.png",
+   "product_images": [
+    "https://cdnv2.tgdd.vn/mwg-static/topzone/Products/Images/5698/335383/mac-studio-m3-ultra-96gb-1tb-070325-043409-028-650x650.png"
+   ],
+   "product_description": "Apple",
+   "product_category": [
+    "0000000000000000000003ea"
+   ],
+   "product_categoryName": "Mac",
+   "product_brand": "Apple",
+   "product_price": {
+    "originalPrice": 113690000,
+    "priceAfterDiscount": 90952000,
+    "discount": 20
+   },
+   "product_ratingAverage": 4.1,
+   "product_quantity": 147,
+   "product_sold": 293,
+   "product_tags": [
+    "giam-gia"
+   ],
+   "isPublished": true,
+   "isDraft": false,
+   "createdAt": "2026-01-01T00:00:00.000Z",
+   "updatedAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+   "_id": "000000000000000000000018",
+   "product_name": "MacBook Air 15 inch M4 24GB/1TB",
+   "product_slug": "macbook-air-15-inch-m4-24gb-1tb-24",
+   "product_thumb": "https://cdn.tgdd.vn/Products/Images/44/335377/s16/macbook-air-15-inch-m4-thumb-xanh-da-troi-650x650.png",
+   "product_images": [
+    "https://cdn.tgdd.vn/Products/Images/44/335377/s16/macbook-air-15-inch-m4-thumb-xanh-da-troi-650x650.png"
+   ],
+   "product_description": "MacBook",
+   "product_category": [
+    "0000000000000000000003ea"
+   ],
+   "product_categoryName": "Mac",
+   "product_brand": "MacBook",
+   "product_price": {
+    "originalPrice": 46090000,
+    "priceAfterDiscount": 43785500,
+    "discount": 5
+   },
+   "product_ratingAverage": 4.3,
+   "product_quantity": 94,
+   "product_sold": 304,
+   "product_tags": [
+    "giam-gia"
+   ],
+   "isPublished": true,
+   "isDraft": false,
+   "createdAt": "2026-01-01T00:00:00.000Z",
+   "updatedAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+   "_id": "000000000000000000000019",
+   "product_name": "MacBook Air 15 inch M4 24GB/512GB",
+   "product_slug": "macbook-air-15-inch-m4-24gb-512gb-25",
+   "product_thumb": "https://cdn.tgdd.vn/Products/Images/44/335376/s16/macbook-air-15-inch-m4-24gb-256gb-060325-100000-423-650x650.png",
+   "product_images": [
+    "https://cdn.tgdd.vn/Products/Images/44/335376/s16/macbook-air-15-inch-m4-24gb-256gb-060325-100000-423-650x650.png"
+   ],
+   "product_description": "MacBook",
+   "product_category": [
+    "0000000000000000000003ea"
+   ],
+   "product_categoryName": "Mac",
+   "product_brand": "MacBook",
+   "product_price": {
+    "originalPrice": 39990000,
+    "priceAfterDiscount": 35991000,
+    "discount": 10
+   },
+   "product_ratingAverage": 4.6,
+   "product_quantity": 121,
+   "product_sold": 35,
+   "product_tags": [
+    "giam-gia"
+   ],
+   "isPublished": true,
+   "isDraft": false,
+   "createdAt": "2026-01-01T00:00:00.000Z",
+   "updatedAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+   "_id": "00000000000000000000001a",
+   "product_name": "MacBook Air 15 inch M4 24GB/256GB",
+   "product_slug": "macbook-air-15-inch-m4-24gb-256gb-26",
+   "product_thumb": "https://cdn.tgdd.vn/Products/Images/44/335375/s16/macbook-air-15-inch-m4-thumb-xanh-da-troi-650x650.png",
+   "product_images": [
+    "https://cdn.tgdd.vn/Products/Images/44/335375/s16/macbook-air-15-inch-m4-thumb-xanh-da-troi-650x650.png"
+   ],
+   "product_description": "MacBook",
+   "product_category": [
+    "0000000000000000000003ea"
+   ],
+   "product_categoryName": "Mac",
+   "product_brand": "MacBook",
+   "product_price": {
+    "originalPrice": 35290000,
+    "priceAfterDiscount": 35290000,
+    "discount": 0
+   },
+   "product_ratingAverage": 4.9,
+   "product_quantity": 126,
+   "product_sold": 356,
+   "product_tags": [
+    "moi"
+   ],
+   "isPublished": true,
+   "isDraft": false,
+   "createdAt": "2026-01-01T00:00:00.000Z",
+   "updatedAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+   "_id": "00000000000000000000001b",
+   "product_name": "MacBook Air 15 inch M4 16GB/1TB",
+   "product_slug": "macbook-air-15-inch-m4-16gb-1tb-27",
+   "product_thumb": "https://cdn.tgdd.vn/Products/Images/44/335374/s16/macbook-air-15-inch-m4-thumb-xanh-da-troi-650x650.png",
+   "product_images": [
+    "https://cdn.tgdd.vn/Products/Images/44/335374/s16/macbook-air-15-inch-m4-thumb-xanh-da-troi-650x650.png"
+   ],
+   "product_description": "MacBook",
+   "product_category": [
+    "0000000000000000000003ea"
+   ],
+   "product_categoryName": "Mac",
+   "product_brand": "MacBook",
+   "product_price": {
+    "originalPrice": 40690000,
+    "priceAfterDiscount": 32552000,
+    "discount": 20
+   },
+   "product_ratingAverage": 4.1,
+   "product_quantity": 192,
+   "product_sold": 359,
+   "product_tags": [
+    "giam-gia"
+   ],
+   "isPublished": true,
+   "isDraft": false,
+   "createdAt": "2026-01-01T00:00:00.000Z",
+   "updatedAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+   "_id": "00000000000000000000001c",
+   "product_name": "MacBook Air 15 inch M4 16GB/512GB",
+   "product_slug": "macbook-air-15-inch-m4-16gb-512gb-28",
+   "product_thumb": "https://cdn.tgdd.vn/Products/Images/44/335373/s16/macbook-air-15-inch-m4-thumb-bac-650x650.png",
+   "product_images": [
+    "https://cdn.tgdd.vn/Products/Images/44/335373/s16/macbook-air-15-inch-m4-thumb-bac-650x650.png"
+   ],
+   "product_description": "MacBook",
+   "product_category": [
+    "0000000000000000000003ea"
+   ],
+   "product_categoryName": "Mac",
+   "product_brand": "MacBook",
+   "product_price": {
+    "originalPrice": 34490000,
+    "priceAfterDiscount": 32765500,
+    "discount": 5
+   },
+   "product_ratingAverage": 4.6,
+   "product_quantity": 179,
+   "product_sold": 420,
+   "product_tags": [
+    "giam-gia"
+   ],
+   "isPublished": true,
+   "isDraft": false,
+   "createdAt": "2026-01-01T00:00:00.000Z",
+   "updatedAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+   "_id": "00000000000000000000001d",
+   "product_name": "MacBook Air 15 inch M4 16GB/256GB",
+   "product_slug": "macbook-air-15-inch-m4-16gb-256gb-29",
+   "product_thumb": "https://cdn.tgdd.vn/Products/Images/44/335372/s16/macbook-air-15-inch-m4-thumb-xanh-den-1-650x650.png",
+   "product_images": [
+    "https://cdn.tgdd.vn/Products/Images/44/335372/s16/macbook-air-15-inch-m4-thumb-xanh-den-1-650x650.png"
+   ],
+   "product_description": "MacBook",
+   "product_category": [
+    "0000000000000000000003ea"
+   ],
+   "product_categoryName": "Mac",
+   "product_brand": "MacBook",
+   "product_price": {
+    "originalPrice": 29890000,
+    "priceAfterDiscount": 26901000,
+    "discount": 10
+   },
+   "product_ratingAverage": 4.3,
+   "product_quantity": 103,
+   "product_sold": 454,
+   "product_tags": [
+    "giam-gia"
+   ],
+   "isPublished": true,
+   "isDraft": false,
+   "createdAt": "2026-01-01T00:00:00.000Z",
+   "updatedAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+   "_id": "00000000000000000000001e",
+   "product_name": "MacBook Air 13 inch M4 32GB/1TB",
+   "product_slug": "macbook-air-13-inch-m4-32gb-1tb-30",
+   "product_thumb": "https://cdnv2.tgdd.vn/mwg-static/topzone/Products/Images/44/335371/macbook-air-13-inch-m4-32gb-1tb-060325-094917-813-650x650.png",
+   "product_images": [
+    "https://cdnv2.tgdd.vn/mwg-static/topzone/Products/Images/44/335371/macbook-air-13-inch-m4-32gb-1tb-060325-094917-813-650x650.png"
+   ],
+   "product_description": "MacBook",
+   "product_category": [
+    "0000000000000000000003ea"
+   ],
+   "product_categoryName": "Mac",
+   "product_brand": "MacBook",
+   "product_price": {
+    "originalPrice": 45090000,
+    "priceAfterDiscount": 36072000,
+    "discount": 20
+   },
+   "product_ratingAverage": 4.3,
+   "product_quantity": 123,
+   "product_sold": 181,
+   "product_tags": [
+    "giam-gia"
+   ],
+   "isPublished": true,
+   "isDraft": false,
+   "createdAt": "2026-01-01T00:00:00.000Z",
+   "updatedAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+   "_id": "00000000000000000000001f",
+   "product_name": "Apple Watch Series 11 GPS + Cellular 42mm viền Titanium dây Milan",
+   "product_slug": "apple-watch-series-11-gps-cellular-42mm-vien-titanium-day-milan-31",
+   "product_thumb": "https://cdn.tgdd.vn/Products/Images/7077/344754/s16/apple-watch-series-11-gps-cellular-vien-titanium-day-milan-vang-thumb-650x650.png",
+   "product_images": [
+    "https://cdn.tgdd.vn/Products/Images/7077/344754/s16/apple-watch-series-11-gps-cellular-vien-titanium-day-milan-vang-thumb-650x650.png"
+   ],
+   "product_description": "Apple",
+   "product_category": [
+    "0000000000000000000003eb"
+   ],
+   "product_categoryName": "Watch",
+   "product_brand": "Apple",
+   "product_price": {
+    "originalPrice": 22490000,
+    "priceAfterDiscount": 22490000,
+    "discount": 0
+   },
+   "product_ratingAverage": 4.6,
+   "product_quantity": 131,
+   "product_sold": 30,
+   "product_tags": [
+    "moi"
+   ],
+   "isPublished": true,
+   "isDraft": false,
+   "createdAt": "2026-01-01T00:00:00.000Z",
+   "updatedAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+   "_id": "000000000000000000000020",
+   "product_name": "Apple Watch Series 11 GPS + Cellular 42m viền Titanium dây thể thao",
+   "product_slug": "apple-watch-series-11-gps-cellular-42m-vien-titanium-day-the-thao-32",
+   "product_thumb": "https://cdn.tgdd.vn/Products/Images/7077/344758/s16/apple-watch-series-11-gps-cellular-vien-titanium-day-the-thao-vamg-thumb-650x650.png",
+   "product_images": [
+    "https://cdn.tgdd.vn/Products/Images/7077/344758/s16/apple-watch-series-11-gps-cellular-vien-titanium-day-the-thao-vamg-thumb-650x650.png"
+   ],
+   "product_description": "Apple",
+   "product_category": [
+    "0000000000000000000003eb"
+   ],
+   "product_categoryName": "Watch",
+   "product_brand": "Apple",
+   "product_price": {
+    "originalPrice": 20990000,
+    "priceAfterDiscount": 20990000,
+    "discount": 0
+   },
+   "product_ratingAverage": 4.8,
+   "product_quantity": 38,
+   "product_sold": 378,
+   "product_tags": [
+    "moi"
+   ],
+   "isPublished": true,
+   "isDraft": false,
+   "createdAt": "2026-01-01T00:00:00.000Z",
+   "updatedAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+   "_id": "000000000000000000000021",
+   "product_name": "Apple Watch Ultra 3 GPS + Cellular 49mm viền Titanium dây Milan",
+   "product_slug": "apple-watch-ultra-3-gps-cellular-49mm-vien-titanium-day-milan-33",
+   "product_thumb": "https://cdn.tgdd.vn/Products/Images/7077/344809/s16/apple-watch-ultra-3-gps-cellular-49mm-vien-titanium-day-milan-den-thumb-650x650.png",
+   "product_images": [
+    "https://cdn.tgdd.vn/Products/Images/7077/344809/s16/apple-watch-ultra-3-gps-cellular-49mm-vien-titanium-day-milan-den-thumb-650x650.png"
+   ],
+   "product_description": "Apple",
+   "product_category": [
+    "0000000000000000000003eb"
+   ],
+   "product_categoryName": "Watch",
+   "product_brand": "Apple",
+   "product_price": {
+    "originalPrice": 26990000,
+    "priceAfterDiscount": 26990000,
+    "discount": 0
+   },
+   "product_ratingAverage": 4.4,
+   "product_quantity": 132,
+   "product_sold": 41,
+   "product_tags": [
+    "moi"
+   ],
+   "isPublished": true,
+   "isDraft": false,
+   "createdAt": "2026-01-01T00:00:00.000Z",
+   "updatedAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+   "_id": "000000000000000000000022",
+   "product_name": "Apple Watch Ultra 3 GPS + Cellular 49mm viền Titanium dây Alpine",
+   "product_slug": "apple-watch-ultra-3-gps-cellular-49mm-vien-titanium-day-alpine-34",
+   "product_thumb": "https://cdn.tgdd.vn/Products/Images/7077/344766/s16/apple-watch-ultra-3-gps-cellular-49mm-vien-titanium-day-alpine-den-thumb-650x650.png",
+   "product_images": [
+    "https://cdn.tgdd.vn/Products/Images/7077/344766/s16/apple-watch-ultra-3-gps-cellular-49mm-vien-titanium-day-alpine-den-thumb-650x650.png"
+   ],
+   "product_description": "Apple",
+   "product_category": [
+    "0000000000000000000003eb"
+   ],
+   "product_categoryName": "Watch",
+   "product_brand": "Apple",
+   "product_price": {
+    "originalPrice": 23990000,
+    "priceAfterDiscount": 23990000,
+    "discount": 0
+   },
+   "product_ratingAverage": 4.4,
+   "product_quantity": 145,
+   "product_sold": 142,
+   "product_tags": [
+    "moi"
+   ],
+   "isPublished": true,
+   "isDraft": false,
+   "createdAt": "2026-01-01T00:00:00.000Z",
+   "updatedAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+   "_id": "000000000000000000000023",
+   "product_name": "Apple Watch Ultra 3 GPS + Cellular 49mm viền Titanium dây Trail",
+   "product_slug": "apple-watch-ultra-3-gps-cellular-49mm-vien-titanium-day-trail-35",
+   "product_thumb": "https://cdn.tgdd.vn/Products/Images/7077/344765/s16/apple-watch-ultra-3-gps-cellular-49mm-vien-titanium-day-trail-den-thumb-650x650.png",
+   "product_images": [
+    "https://cdn.tgdd.vn/Products/Images/7077/344765/s16/apple-watch-ultra-3-gps-cellular-49mm-vien-titanium-day-trail-den-thumb-650x650.png"
+   ],
+   "product_description": "Apple",
+   "product_category": [
+    "0000000000000000000003eb"
+   ],
+   "product_categoryName": "Watch",
+   "product_brand": "Apple",
+   "product_price": {
+    "originalPrice": 23990000,
+    "priceAfterDiscount": 23990000,
+    "discount": 0
+   },
+   "product_ratingAverage": 4.8,
+   "product_quantity": 145,
+   "product_sold": 142,
+   "product_tags": [
+    "moi"
+   ],
+   "isPublished": true,
+   "isDraft": false,
+   "createdAt": "2026-01-01T00:00:00.000Z",
+   "updatedAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+   "_id": "000000000000000000000024",
+   "product_name": "Apple Watch Ultra 3 GPS + Cellular 49mm viền Titanium dây Ocean",
+   "product_slug": "apple-watch-ultra-3-gps-cellular-49mm-vien-titanium-day-ocean-36",
+   "product_thumb": "https://cdn.tgdd.vn/Products/Images/7077/344764/s16/apple-watch-ultra-3-gps-cellular-49mm-vien-titanium-day-ocean-den-thumb-1-650x650.png",
+   "product_images": [
+    "https://cdn.tgdd.vn/Products/Images/7077/344764/s16/apple-watch-ultra-3-gps-cellular-49mm-vien-titanium-day-ocean-den-thumb-1-650x650.png"
+   ],
+   "product_description": "Apple",
+   "product_category": [
+    "0000000000000000000003eb"
+   ],
+   "product_categoryName": "Watch",
+   "product_brand": "Apple",
+   "product_price": {
+    "originalPrice": 23990000,
+    "priceAfterDiscount": 19192000,
+    "discount": 20
+   },
+   "product_ratingAverage": 4.4,
+   "product_quantity": 96,
+   "product_sold": 349,
+   "product_tags": [
+    "giam-gia"
+   ],
+   "isPublished": true,
+   "isDraft": false,
+   "createdAt": "2026-01-01T00:00:00.000Z",
+   "updatedAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+   "_id": "000000000000000000000025",
+   "product_name": "Apple Watch Series 11 GPS + Cellular 42mm viền nhôm dây thể thao",
+   "product_slug": "apple-watch-series-11-gps-cellular-42mm-vien-nhom-day-the-thao-37",
+   "product_thumb": "https://cdn.tgdd.vn/Products/Images/7077/344752/s16/apple-watch-series-11-gps-cellular-42mm-vien-nhom-day-the-thao-den-thumb-650x650.png",
+   "product_images": [
+    "https://cdn.tgdd.vn/Products/Images/7077/344752/s16/apple-watch-series-11-gps-cellular-42mm-vien-nhom-day-the-thao-den-thumb-650x650.png"
+   ],
+   "product_description": "Apple",
+   "product_category": [
+    "0000000000000000000003eb"
+   ],
+   "product_categoryName": "Watch",
+   "product_brand": "Apple",
+   "product_price": {
+    "originalPrice": 14490000,
+    "priceAfterDiscount": 13041000,
+    "discount": 10
+   },
+   "product_ratingAverage": 5.0,
+   "product_quantity": 43,
+   "product_sold": 42,
+   "product_tags": [
+    "giam-gia"
+   ],
+   "isPublished": true,
+   "isDraft": false,
+   "createdAt": "2026-01-01T00:00:00.000Z",
+   "updatedAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+   "_id": "000000000000000000000026",
+   "product_name": "Apple Watch Series 11 GPS 42mm viền nhôm dây thể thao",
+   "product_slug": "apple-watch-series-11-gps-42mm-vien-nhom-day-the-thao-38",
+   "product_thumb": "https://cdn.tgdd.vn/Products/Images/7077/344750/s16/apple-watch-series-11-42mm-vien-nhom-day-the-thao-vang-hong-thumb-650x650.png",
+   "product_images": [
+    "https://cdn.tgdd.vn/Products/Images/7077/344750/s16/apple-watch-series-11-42mm-vien-nhom-day-the-thao-vang-hong-thumb-650x650.png"
+   ],
+   "product_description": "Apple",
+   "product_category": [
+    "0000000000000000000003eb"
+   ],
+   "product_categoryName": "Watch",
+   "product_brand": "Apple",
+   "product_price": {
+    "originalPrice": 11490000,
+    "priceAfterDiscount": 11490000,
+    "discount": 0
+   },
+   "product_ratingAverage": 4.2,
+   "product_quantity": 173,
+   "product_sold": 119,
+   "product_tags": [
+    "moi"
+   ],
+   "isPublished": true,
+   "isDraft": false,
+   "createdAt": "2026-01-01T00:00:00.000Z",
+   "updatedAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+   "_id": "000000000000000000000027",
+   "product_name": "Apple Watch SE 3 GPS + Cellular 40mm viền nhôm dây thể thao",
+   "product_slug": "apple-watch-se-3-gps-cellular-40mm-vien-nhom-day-the-thao-39",
+   "product_thumb": "https://cdn.tgdd.vn/Products/Images/7077/344769/s16/apple-watch-se-3-gps-cellular-40mm-vien-nhom-day-the-thao-starlight-thumb-650x650.png",
+   "product_images": [
+    "https://cdn.tgdd.vn/Products/Images/7077/344769/s16/apple-watch-se-3-gps-cellular-40mm-vien-nhom-day-the-thao-starlight-thumb-650x650.png"
+   ],
+   "product_description": "Apple",
+   "product_category": [
+    "0000000000000000000003eb"
+   ],
+   "product_categoryName": "Watch",
+   "product_brand": "Apple",
+   "product_price": {
+    "originalPrice": 8490000,
+    "priceAfterDiscount": 8490000,
+    "discount": 0
+   },
+   "product_ratingAverage": 4.5,
+   "product_quantity": 155,
+   "product_sold": 93,
+   "product_tags": [
+    "moi"
+   ],
+   "isPublished": true,
+   "isDraft": false,
+   "createdAt": "2026-01-01T00:00:00.000Z",
+   "updatedAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+   "_id": "000000000000000000000028",
+   "product_name": "Apple Watch SE 3 GPS 40mm viền nhôm dây thể thao",
+   "product_slug": "apple-watch-se-3-gps-40mm-vien-nhom-day-the-thao-40",
+   "product_thumb": "https://cdn.tgdd.vn/Products/Images/7077/344767/s16/apple-watch-se-3-40mm-vien-nhom-day-the-thao-starlight-thumb-650x650.png",
+   "product_images": [
+    "https://cdn.tgdd.vn/Products/Images/7077/344767/s16/apple-watch-se-3-40mm-vien-nhom-day-the-thao-starlight-thumb-650x650.png"
+   ],
+   "product_description": "Apple",
+   "product_category": [
+    "0000000000000000000003eb"
+   ],
+   "product_categoryName": "Watch",
+   "product_brand": "Apple",
+   "product_price": {
+    "originalPrice": 6990000,
+    "priceAfterDiscount": 6640500,
+    "discount": 5
+   },
+   "product_ratingAverage": 4.3,
+   "product_quantity": 42,
+   "product_sold": 214,
+   "product_tags": [
+    "giam-gia"
+   ],
+   "isPublished": true,
+   "isDraft": false,
+   "createdAt": "2026-01-01T00:00:00.000Z",
+   "updatedAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+   "_id": "000000000000000000000029",
+   "product_name": "AirPods Pro 3",
+   "product_slug": "airpods-pro-3-41",
+   "product_thumb": "https://cdnv2.tgdd.vn/mwg-static/topzone/Products/Images/54/344776/airpods-pro-3-100925-025234-544-650x650.png",
+   "product_images": [
+    "https://cdnv2.tgdd.vn/mwg-static/topzone/Products/Images/54/344776/airpods-pro-3-100925-025234-544-650x650.png"
+   ],
+   "product_description": "Apple",
+   "product_category": [
+    "0000000000000000000003ec"
+   ],
+   "product_categoryName": "Loa",
+   "product_brand": "Apple",
+   "product_price": {
+    "originalPrice": 6790000,
+    "priceAfterDiscount": 5771500,
+    "discount": 15
+   },
+   "product_ratingAverage": 4.4,
+   "product_quantity": 149,
+   "product_sold": 163,
+   "product_tags": [
+    "giam-gia"
+   ],
+   "isPublished": true,
+   "isDraft": false,
+   "createdAt": "2026-01-01T00:00:00.000Z",
+   "updatedAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+   "_id": "00000000000000000000002a",
+   "product_name": "Loa Bluetooth Marshall Middleton II",
+   "product_slug": "loa-bluetooth-marshall-middleton-ii-42",
+   "product_thumb": "https://cdnv2.tgdd.vn/mwg-static/topzone/Products/Images/2162/341469/loa-bluetooth-marshall-middleton-ii-thumb-638896617764120460-650x650.png",
+   "product_images": [
+    "https://cdnv2.tgdd.vn/mwg-static/topzone/Products/Images/2162/341469/loa-bluetooth-marshall-middleton-ii-thumb-638896617764120460-650x650.png"
+   ],
+   "product_description": "Marshall",
+   "product_category": [
+    "0000000000000000000003ec"
+   ],
+   "product_categoryName": "Loa",
+   "product_brand": "Marshall",
+   "product_price": {
+    "originalPrice": 8990000,
+    "priceAfterDiscount": 8990000,
+    "discount": 0
+   },
+   "product_ratingAverage": 4.7,
+   "product_quantity": 136,
+   "product_sold": 486,
+   "product_tags": [
+    "moi"
+   ],
+   "isPublished": true,
+   "isDraft": false,
+   "createdAt": "2026-01-01T00:00:00.000Z",
+   "updatedAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+   "_id": "00000000000000000000002b",
+   "product_name": "Tai nghe TWS Beats Powerbeats Pro 2",
+   "product_slug": "tai-nghe-tws-beats-powerbeats-pro-2-43",
+   "product_thumb": "https://cdn.tgdd.vn/Products/Images/54/338377/s16/tai-nghe-bluetooth-true-wireless-beats-powerbeats-pro-2-vang-mo-thumb-650x650.png",
+   "product_images": [
+    "https://cdn.tgdd.vn/Products/Images/54/338377/s16/tai-nghe-bluetooth-true-wireless-beats-powerbeats-pro-2-vang-mo-thumb-650x650.png"
+   ],
+   "product_description": "Beats",
+   "product_category": [
+    "0000000000000000000003ec"
+   ],
+   "product_categoryName": "Loa",
+   "product_brand": "Beats",
+   "product_price": {
+    "originalPrice": 6390000,
+    "priceAfterDiscount": 5431500,
+    "discount": 15
+   },
+   "product_ratingAverage": 4.7,
+   "product_quantity": 194,
+   "product_sold": 27,
+   "product_tags": [
+    "giam-gia"
+   ],
+   "isPublished": true,
+   "isDraft": false,
+   "createdAt": "2026-01-01T00:00:00.000Z",
+   "updatedAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+   "_id": "00000000000000000000002c",
+   "product_name": "Loa Bluetooth JBL Partybox Encore 2 2Mic",
+   "product_slug": "loa-bluetooth-jbl-partybox-encore-2-2mic-44",
+   "product_thumb": "https://cdnv2.tgdd.vn/mwg-static/topzone/Products/Images/2162/337878/loa-bluetooth-jbl-partybox-encore-2-2mic-130525-021247-804-650x650.png",
+   "product_images": [
+    "https://cdnv2.tgdd.vn/mwg-static/topzone/Products/Images/2162/337878/loa-bluetooth-jbl-partybox-encore-2-2mic-130525-021247-804-650x650.png"
+   ],
+   "product_description": "JBL",
+   "product_category": [
+    "0000000000000000000003ec"
+   ],
+   "product_categoryName": "Loa",
+   "product_brand": "JBL",
+   "product_price": {
+    "originalPrice": 9900000,
+    "priceAfterDiscount": 8910000,
+    "discount": 10
+   },
+   "product_ratingAverage": 4.9,
+   "product_quantity": 179,
+   "product_sold": 408,
+   "product_tags": [
+    "giam-gia"
+   ],
+   "isPublished": true,
+   "isDraft": false,
+   "createdAt": "2026-01-01T00:00:00.000Z",
+   "updatedAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+   "_id": "00000000000000000000002d",
+   "product_name": "Tai nghe chụp tai Sony MDR-ZX110AP",
+   "product_slug": "tai-nghe-chup-tai-sony-mdr-zx110ap-45",
+   "product_thumb": "https://cdn.tgdd.vn/Products/Images/54/75430/s16/tai-nghe-sony-mdr-zx110ap-trang-tn-650x650.png",
+   "product_images": [
+    "https://cdn.tgdd.vn/Products/Images/54/75430/s16/tai-nghe-sony-mdr-zx110ap-trang-tn-650x650.png"
+   ],
+   "product_description": "Sony",
+   "product_category": [
+    "0000000000000000000003ec"
+   ],
+   "product_categoryName": "Loa",
+   "product_brand": "Sony",
+   "product_price": {
+    "originalPrice": 380000,
+    "priceAfterDiscount": 323000,
+    "discount": 15
+   },
+   "product_ratingAverage": 4.4,
+   "product_quantity": 107,
+   "product_sold": 201,
+   "product_tags": [
+    "giam-gia"
+   ],
+   "isPublished": true,
+   "isDraft": false,
+   "createdAt": "2026-01-01T00:00:00.000Z",
+   "updatedAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+   "_id": "00000000000000000000002e",
+   "product_name": "Loa Bluetooth JBL Charge 6",
+   "product_slug": "loa-bluetooth-jbl-charge-6-46",
+   "product_thumb": "https://cdnv2.tgdd.vn/mwg-static/topzone/Products/Images/2162/337464/loa-bluetooth-jbl-charge-6-050525-094701-021-650x650.png",
+   "product_images": [
+    "https://cdnv2.tgdd.vn/mwg-static/topzone/Products/Images/2162/337464/loa-bluetooth-jbl-charge-6-050525-094701-021-650x650.png"
+   ],
+   "product_description": "JBL",
+   "product_category": [
+    "0000000000000000000003ec"
+   ],
+   "product_categoryName": "Loa",
+   "product_brand": "JBL",
+   "product_price": {
+    "originalPrice": 4500000,
+    "priceAfterDiscount": 4500000,
+    "discount": 0
+   },
+   "product_ratingAverage": 4.5,
+   "product_quantity": 107,
+   "product_sold": 31,
+   "product_tags": [
+    "moi"
+   ],
+   "isPublished": true,
+   "isDraft": false,
+   "createdAt": "2026-01-01T00:00:00.000Z",
+   "updatedAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+   "_id": "00000000000000000000002f",
+   "product_name": "Loa Bluetooth JBL Flip 7",
+   "product_slug": "loa-bluetooth-jbl-flip-7-47",
+   "product_thumb": "https://cdnv2.tgdd.vn/mwg-static/topzone/Products/Images/2162/337463/loa-bluetooth-jbl-flip-7-020525-071848-901-650x650.png",
+   "product_images": [
+    "https://cdnv2.tgdd.vn/mwg-static/topzone/Products/Images/2162/337463/loa-bluetooth-jbl-flip-7-020525-071848-901-650x650.png"
+   ],
+   "product_description": "JBL",
+   "product_category": [
+    "0000000000000000000003ec"
+   ],
+   "product_categoryName": "Loa",
+   "product_brand": "JBL",
+   "product_price": {
+    "originalPrice": 3520000,
+    "priceAfterDiscount": 3520000,
+    "discount": 0
+   },
+   "product_ratingAverage": 4.1,
+   "product_quantity": 58,
+   "product_sold": 225,
+   "product_tags": [
+    "moi"
+   ],
+   "isPublished": true,
+   "isDraft": false,
+   "createdAt": "2026-01-01T00:00:00.000Z",
+   "updatedAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+   "_id": "000000000000000000000030",
+   "product_name": "Loa Bluetooth Harman Kardon Onyx Studio 9",
+   "product_slug": "loa-bluetooth-harman-kardon-onyx-studio-9-48",
+   "product_thumb": "https://cdnv2.tgdd.vn/mwg-static/topzone/Products/Images/2162/333742/loa-bluetooth-harman-kardon-onyx-studio-9-281224-025917-705-650x650.png",
+   "product_images": [
+    "https://cdnv2.tgdd.vn/mwg-static/topzone/Products/Images/2162/333742/loa-bluetooth-harman-kardon-onyx-studio-9-281224-025917-705-650x650.png"
+   ],
+   "product_description": "Harman Kardon",
+   "product_category": [
+    "0000000000000000000003ec"
+   ],
+   "product_categoryName": "Loa",
+   "product_brand": "Harman Kardon",
+   "product_price": {
+    "originalPrice": 5880000,
+    "priceAfterDiscount": 5880000,
+    "discount": 0
+   },
+   "product_ratingAverage": 4.1,
+   "product_quantity": 158,
+   "product_sold": 26,
+   "product_tags": [
+    "moi"
+   ],
+   "isPublished": true,
+   "isDraft": false,
+   "createdAt": "2026-01-01T00:00:00.000Z",
+   "updatedAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+   "_id": "000000000000000000000031",
+   "product_name": "Tai nghe TWS JBL Tune Beam 2",
+   "product_slug": "tai-nghe-tws-jbl-tune-beam-2-49",
+   "product_thumb": "https://cdnv2.tgdd.vn/mwg-static/topzone/Products/Images/54/332456/tai-nghe-tws-jbl-tune-beam-2-190325-025013-662-650x650.png",
+   "product_images": [
+    "https://cdnv2.tgdd.vn/mwg-static/topzone/Products/Images/54/332456/tai-nghe-tws-jbl-tune-beam-2-190325-025013-662-650x650.png"
+   ],
+   "product_description": "JBL",
+   "product_category": [
+    "0000000000000000000003ec"
+   ],
+   "product_categoryName": "Loa",
+   "product_brand": "JBL",
+   "product_price": {
+    "originalPrice": 2345000,
+    "priceAfterDiscount": 2345000,
+    "discount": 0
+   },
+   "product_ratingAverage": 4.0,
+   "product_quantity": 43,
+   "product_sold": 274,
+   "product_tags": [
+    "moi"
+   ],
+   "isPublished": true,
+   "isDraft": false,
+   "createdAt": "2026-01-01T00:00:00.000Z",
+   "updatedAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+   "_id": "000000000000000000000032",
+   "product_name": "Tai nghe TWS JBL Wave Beam 2",
+   "product_slug": "tai-nghe-tws-jbl-wave-beam-2-50",
+   "product_thumb": "https://cdnv2.tgdd.vn/mwg-static/topzone/Products/Images/54/332455/tai-nghe-tws-jbl-wave-beam-2-180325-023259-846-650x650.png",
+   "product_images": [
+    "https://cdnv2.tgdd.vn/mwg-static/topzone/Products/Images/54/332455/tai-nghe-tws-jbl-wave-beam-2-180325-023259-846-650x650.png"
+   ],
+   "product_description": "JBL",
+   "product_category": [
+    "0000000000000000000003ec"
+   ],
+   "product_categoryName": "Loa",
+   "product_brand": "JBL",
+   "product_price": {
+    "originalPrice": 1360000,
+    "priceAfterDiscount": 1360000,
+    "discount": 0
+   },
+   "product_ratingAverage": 4.9,
+   "product_quantity": 162,
+   "product_sold": 13,
+   "product_tags": [
+    "moi"
+   ],
+   "isPublished": true,
+   "isDraft": false,
+   "createdAt": "2026-01-01T00:00:00.000Z",
+   "updatedAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+   "_id": "000000000000000000000033",
+   "product_name": "Apple Pencil Pro",
+   "product_slug": "apple-pencil-pro-51",
+   "product_thumb": "https://cdn.tgdd.vn/Products/Images/1882/325539/s16/apple-pencil-pro-650x650.png",
+   "product_images": [
+    "https://cdn.tgdd.vn/Products/Images/1882/325539/s16/apple-pencil-pro-650x650.png"
+   ],
+   "product_description": "Apple",
+   "product_category": [
+    "0000000000000000000003ed"
+   ],
+   "product_categoryName": "Phu kien",
+   "product_brand": "Apple",
+   "product_price": {
+    "originalPrice": 3190000,
+    "priceAfterDiscount": 3190000,
+    "discount": 0
+   },
+   "product_ratingAverage": 4.9,
+   "product_quantity": 162,
+   "product_sold": 192,
+   "product_tags": [
+    "moi"
+   ],
+   "isPublished": true,
+   "isDraft": false,
+   "createdAt": "2026-01-01T00:00:00.000Z",
+   "updatedAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+   "_id": "000000000000000000000034",
+   "product_name": "Adapter sạc Apple USB-C 20W",
+   "product_slug": "adapter-sac-apple-usb-c-20w-52",
+   "product_thumb": "https://cdn.tgdd.vn/Products/Images/9499/230315/s16/adapter-sac-type-c-20w-cho-iphone-ipad-apple-mhje3-101021-023343-650x650.png",
+   "product_images": [
+    "https://cdn.tgdd.vn/Products/Images/9499/230315/s16/adapter-sac-type-c-20w-cho-iphone-ipad-apple-mhje3-101021-023343-650x650.png"
+   ],
+   "product_description": "Apple",
+   "product_category": [
+    "0000000000000000000003ed"
+   ],
+   "product_categoryName": "Phu kien",
+   "product_brand": "Apple",
+   "product_price": {
+    "originalPrice": 540000,
+    "priceAfterDiscount": 540000,
+    "discount": 0
+   },
+   "product_ratingAverage": 4.6,
+   "product_quantity": 93,
+   "product_sold": 308,
+   "product_tags": [
+    "moi"
+   ],
+   "isPublished": true,
+   "isDraft": false,
+   "createdAt": "2026-01-01T00:00:00.000Z",
+   "updatedAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+   "_id": "000000000000000000000035",
+   "product_name": "Dây đeo chéo Apple Vàng Neon MGGE4",
+   "product_slug": "day-deo-cheo-apple-vang-neon-mgge4-53",
+   "product_thumb": "https://cdnv2.tgdd.vn/mwg-static/topzone/Products/Images/13878/354825/day-deo-cheo-apple-vang-neon-mgge4-thumb-638942391913305355-650x650.png",
+   "product_images": [
+    "https://cdnv2.tgdd.vn/mwg-static/topzone/Products/Images/13878/354825/day-deo-cheo-apple-vang-neon-mgge4-thumb-638942391913305355-650x650.png"
+   ],
+   "product_description": "Apple",
+   "product_category": [
+    "0000000000000000000003ed"
+   ],
+   "product_categoryName": "Phu kien",
+   "product_brand": "Apple",
+   "product_price": {
+    "originalPrice": 1690000,
+    "priceAfterDiscount": 1605500,
+    "discount": 5
+   },
+   "product_ratingAverage": 4.5,
+   "product_quantity": 34,
+   "product_sold": 434,
+   "product_tags": [
+    "giam-gia"
+   ],
+   "isPublished": true,
+   "isDraft": false,
+   "createdAt": "2026-01-01T00:00:00.000Z",
+   "updatedAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+   "_id": "000000000000000000000036",
+   "product_name": "Ốp lưng MagSafe iPhone 17 Pro Max TechWoven Apple",
+   "product_slug": "op-lung-magsafe-iphone-17-pro-max-techwoven-apple-54",
+   "product_thumb": "https://cdn.tgdd.vn/Products/Images/60/345676/s16/op-lung-magsafe-iphone-17-pro-max-techwoven-apple-tim-thumb-650x650.png",
+   "product_images": [
+    "https://cdn.tgdd.vn/Products/Images/60/345676/s16/op-lung-magsafe-iphone-17-pro-max-techwoven-apple-tim-thumb-650x650.png"
+   ],
+   "product_description": "Apple",
+   "product_category": [
+    "0000000000000000000003ed"
+   ],
+   "product_categoryName": "Phu kien",
+   "product_brand": "Apple",
+   "product_price": {
+    "originalPrice": 1690000,
+    "priceAfterDiscount": 1521000,
+    "discount": 10
+   },
+   "product_ratingAverage": 5.0,
+   "product_quantity": 124,
+   "product_sold": 245,
+   "product_tags": [
+    "giam-gia"
+   ],
+   "isPublished": true,
+   "isDraft": false,
+   "createdAt": "2026-01-01T00:00:00.000Z",
+   "updatedAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+   "_id": "000000000000000000000037",
+   "product_name": "Bao da Smart Folio cho iPad Pro M4 11 inch",
+   "product_slug": "bao-da-smart-folio-cho-ipad-pro-m4-11-inch-55",
+   "product_thumb": "https://cdn.tgdd.vn/Products/Images/1662/325750/s16/bao-da-smart-folio-cho-ipad-pro-m4-11-inch-thumb-650x650.png",
+   "product_images": [
+    "https://cdn.tgdd.vn/Products/Images/1662/325750/s16/bao-da-smart-folio-cho-ipad-pro-m4-11-inch-thumb-650x650.png"
+   ],
+   "product_description": "Apple",
+   "product_category": [
+    "0000000000000000000003ed"
+   ],
+   "product_categoryName": "Phu kien",
+   "product_brand": "Apple",
+   "product_price": {
+    "originalPrice": 2190000,
+    "priceAfterDiscount": 1971000,
+    "discount": 10
+   },
+   "product_ratingAverage": 4.3,
+   "product_quantity": 41,
+   "product_sold": 52,
+   "product_tags": [
+    "giam-gia"
+   ],
+   "isPublished": true,
+   "isDraft": false,
+   "createdAt": "2026-01-01T00:00:00.000Z",
+   "updatedAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+   "_id": "000000000000000000000038",
+   "product_name": "Ốp lưng MagSafe iPhone 16 Pro Max Nhựa Trong Apple",
+   "product_slug": "op-lung-magsafe-iphone-16-pro-max-nhua-trong-apple-56",
+   "product_thumb": "https://cdnv2.tgdd.vn/mwg-static/topzone/Products/Images/60/329778/op-lung-magsafe-iphone-16-pro-max-nhua-trong-apple-thumb-1-638695242643696877-650x650.png",
+   "product_images": [
+    "https://cdnv2.tgdd.vn/mwg-static/topzone/Products/Images/60/329778/op-lung-magsafe-iphone-16-pro-max-nhua-trong-apple-thumb-1-638695242643696877-650x650.png"
+   ],
+   "product_description": "Apple",
+   "product_category": [
+    "0000000000000000000003ed"
+   ],
+   "product_categoryName": "Phu kien",
+   "product_brand": "Apple",
+   "product_price": {
+    "originalPrice": 1390000,
+    "priceAfterDiscount": 1112000,
+    "discount": 20
+   },
+   "product_ratingAverage": 4.3,
+   "product_quantity": 72,
+   "product_sold": 245,
+   "product_tags": [
+    "giam-gia"
+   ],
+   "isPublished": true,
+   "isDraft": false,
+   "createdAt": "2026-01-01T00:00:00.000Z",
+   "updatedAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+   "_id": "000000000000000000000039",
+   "product_name": "Apple Pencil (USB-C)",
+   "product_slug": "apple-pencil-usb-c-57",
+   "product_thumb": "https://cdn.tgdd.vn/Products/Images/1882/318196/s16/apple-pencil-usb-c-091123-031115-650x650.png",
+   "product_images": [
+    "https://cdn.tgdd.vn/Products/Images/1882/318196/s16/apple-pencil-usb-c-091123-031115-650x650.png"
+   ],
+   "product_description": "Apple",
+   "product_category": [
+    "0000000000000000000003ed"
+   ],
+   "product_categoryName": "Phu kien",
+   "product_brand": "Apple",
+   "product_price": {
+    "originalPrice": 1990000,
+    "priceAfterDiscount": 1592000,
+    "discount": 20
+   },
+   "product_ratingAverage": 4.2,
+   "product_quantity": 10,
+   "product_sold": 105,
+   "product_tags": [
+    "giam-gia"
+   ],
+   "isPublished": true,
+   "isDraft": false,
+   "createdAt": "2026-01-01T00:00:00.000Z",
+   "updatedAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+   "_id": "00000000000000000000003a",
+   "product_name": "Cáp sạc Type C - Type C 1m",
+   "product_slug": "cap-sac-type-c-type-c-1m-58",
+   "product_thumb": "https://cdn.tgdd.vn/Products/Images/58/315202/s16/cap-type-c-type-c-1m-apple-mqkj3-thumb-5-650x650.png",
+   "product_images": [
+    "https://cdn.tgdd.vn/Products/Images/58/315202/s16/cap-type-c-type-c-1m-apple-mqkj3-thumb-5-650x650.png"
+   ],
+   "product_description": "Apple",
+   "product_category": [
+    "0000000000000000000003ed"
+   ],
+   "product_categoryName": "Phu kien",
+   "product_brand": "Apple",
+   "product_price": {
+    "originalPrice": 540000,
+    "priceAfterDiscount": 459000,
+    "discount": 15
+   },
+   "product_ratingAverage": 4.4,
+   "product_quantity": 181,
+   "product_sold": 278,
+   "product_tags": [
+    "giam-gia"
+   ],
+   "isPublished": true,
+   "isDraft": false,
+   "createdAt": "2026-01-01T00:00:00.000Z",
+   "updatedAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+   "_id": "00000000000000000000003b",
+   "product_name": "Adapter sạc Apple Type C 70W",
+   "product_slug": "adapter-sac-apple-type-c-70w-59",
+   "product_thumb": "https://cdn.tgdd.vn/Products/Images/9499/309907/s16/adapter-sac-apple-type-c-70w-thumb-650x650.png",
+   "product_images": [
+    "https://cdn.tgdd.vn/Products/Images/9499/309907/s16/adapter-sac-apple-type-c-70w-thumb-650x650.png"
+   ],
+   "product_description": "Apple",
+   "product_category": [
+    "0000000000000000000003ed"
+   ],
+   "product_categoryName": "Phu kien",
+   "product_brand": "Apple",
+   "product_price": {
+    "originalPrice": 1390000,
+    "priceAfterDiscount": 1390000,
+    "discount": 0
+   },
+   "product_ratingAverage": 4.8,
+   "product_quantity": 81,
+   "product_sold": 329,
+   "product_tags": [
+    "moi"
+   ],
+   "isPublished": true,
+   "isDraft": false,
+   "createdAt": "2026-01-01T00:00:00.000Z",
+   "updatedAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+   "_id": "00000000000000000000003c",
+   "product_name": "Ốp lưng MagSafe iPhone 16 Pro Max Silicone Apple",
+   "product_slug": "op-lung-magsafe-iphone-16-pro-max-silicone-apple-60",
+   "product_thumb": "https://cdnv2.tgdd.vn/mwg-static/topzone/Products/Images/60/329779/op-lung-magsafe-iphone-16-pro-max-silicone-apple-638629599798112104-650x650.png",
+   "product_images": [
+    "https://cdnv2.tgdd.vn/mwg-static/topzone/Products/Images/60/329779/op-lung-magsafe-iphone-16-pro-max-silicone-apple-638629599798112104-650x650.png"
+   ],
+   "product_description": "Apple",
+   "product_category": [
+    "0000000000000000000003ed"
+   ],
+   "product_categoryName": "Phu kien",
+   "product_brand": "Apple",
+   "product_price": {
+    "originalPrice": 1390000,
+    "priceAfterDiscount": 1390000,
+    "discount": 0
+   },
+   "product_ratingAverage": 4.7,
+   "product_quantity": 71,
+   "product_sold": 265,
+   "product_tags": [
+    "moi"
+   ],
+   "isPublished": true,
+   "isDraft": false,
+   "createdAt": "2026-01-01T00:00:00.000Z",
+   "updatedAt": "2026-01-01T00:00:00.000Z"
+  }
+ ]
+}

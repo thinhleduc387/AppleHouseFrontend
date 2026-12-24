@@ -1,0 +1,76 @@
+{
+  "pageTitle": "Role & Permission Management",
+  "pageSubtitle": "Create, update, and audit system roles and permissions.",
+  "createRole": "Create new role",
+  "stats": {
+    "totalRoles": "Total roles",
+    "totalPermissions": "Total permissions",
+    "avgPermissions": "Avg permissions",
+    "rolesWithPermissions": "Active roles"
+  },
+  "searchPlaceholder": "Search roles by name or description...",
+  "filter": {
+    "all": "All ({{count}})",
+    "active": "Active ({{count}})",
+    "empty": "Empty ({{count}})",
+    "clear": "Clear filters",
+    "showing": "Showing {{shown}} of {{total}} roles"
+  },
+  "roleSection": {
+    "title": "Role management",
+    "subtitle": "Manage and configure system roles"
+  },
+  "empty": {
+    "noRolesTitle": "No roles yet",
+    "noRolesDesc": "Get started by creating your first role to manage permissions.",
+    "createFirst": "Create first role",
+    "noResultsTitle": "No roles found",
+    "noResultsDesc": "Try adjusting your search or filter criteria."
+  },
+  "roleCard": {
+    "noPermissions": "No permissions",
+    "descFallback": "No description provided",
+    "permission": "{{count}} permission",
+    "permissions": "{{count}} permissions",
+    "view": "View details",
+    "delete": "Delete role"
+  },
+  "modal": {
+    "addTitle": "Add new role",
+    "name": "Role name",
+    "namePlaceholder": "Enter role name...",
+    "description": "Description",
+    "descriptionPlaceholder": "Enter role description...",
+    "create": "Create role",
+    "cancel": "Cancel"
+  },
+  "deleteModal": {
+    "title": "Confirm delete",
+    "message": "Are you sure you want to delete the role \"{{name}}\"?",
+    "warning": "This action cannot be undone.",
+    "confirm": "Delete",
+    "cancel": "Cancel"
+  },
+  "details": {
+    "title": "Role details",
+    "save": "Save changes",
+    "id": "ID",
+    "permissions": "Permissions",
+    "addPermission": "Add permission",
+    "addNew": "Add new permission",
+    "resource": "Resource",
+    "actions": "Actions",
+    "cancel": "Cancel",
+    "add": "Add",
+    "toastSaveSuccess": "Saved successfully",
+    "toastSaveError": "Save failed",
+    "selectResourceActions": "Please select resource and at least one action"
+  },
+  "toast": {
+    "createSuccess": "Role created successfully",
+    "createError": "Failed to create role",
+    "deleteSuccess": "Role deleted",
+    "updateSuccess": "Role updated",
+    "updateError": "Role update failed"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "title": "Tin nhắn",
+  "support": "Hỗ trợ",
+  "search": "Tìm kiếm...",
+  "loadingRooms": "Đang tải danh sách...",
+  "noConversation": "Không tìm thấy cuộc trò chuyện",
+  "tryAnotherKeyword": "Thử tìm kiếm với từ khóa khác",
+  "you": "Bạn",
+  "sentImage": "Đã gửi một ảnh",
+  "welcome": "Chào mừng đến trang Chat",
+  "welcomeHint": "Chọn một cuộc trò chuyện từ danh sách bên trái để bắt đầu nhắn tin với khách hàng",
+  "active": "Đang hoạt động",
+  "online": "Online",
+  "loadingMessages": "Đang tải tin nhắn...",
+  "noMessages": "Chưa có tin nhắn",
+  "startChatHint": "Hãy bắt đầu cuộc trò chuyện!",
+  "placeholder": "Nhập tin nhắn...",
+  "uploading": "Đang tải...",
+  "addImage": "Thêm ảnh",
+  "uploadFromDevice": "Tải ảnh từ máy tính",
+  "uploadFromUrl": "Tải ảnh từ URL",
+  "urlPlaceholder": "Nhập URL ảnh (mỗi URL một dòng)...",
+  "addUrl": "Thêm URL",
+  "time": {
+    "justNow": "Vừa xong",
+    "minutesAgo": "{{count}} phút trước",
+    "hoursAgo": "{{count}} giờ trước",
+    "daysAgo": "{{count}} ngày trước"
+  },
+  "error": {
+    "urlRequired": "Vui lòng nhập ít nhất một URL ảnh.",
+    "invalidUrl": "Một số URL không phải ảnh hợp lệ:",
+    "uploadFailed": "Không thể tải ảnh lên, vui lòng thử lại!"
+  }
+}
