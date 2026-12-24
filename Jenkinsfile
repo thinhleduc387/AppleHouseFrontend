@@ -1,43 +1,49 @@
 pipeline {
     agent { label 'app-server' }
 
+    environment {
+        REPO = 'thinhleduc38/applehouse'
+        TAG  = "fe-${BUILD_NUMBER}"
+    }
+
     stages {
-        stage('Install') {
+        stage('Build') {
             steps {
-                echo 'Cài thư viện'
-                // sh 'npm ci'
+                sh 'docker build -t $REPO:$TAG .'
             }
         }
 
-        stage('Build') {
+        stage('Push') {
             steps {
-                echo 'Build ra thư mục dist/'
-                // sh 'npm run build'
-                // sh 'ls -lh dist/'
+                withCredentials([usernamePassword(
+                    credentialsId: 'dockerhub',
+                    usernameVariable: 'DOCKER_USER',
+                    passwordVariable: 'DOCKER_PASS',
+                )]) {
+                    sh 'echo $DOCKER_PASS | docker login -u $DOCKER_USER --password-stdin'
+                    sh 'docker push $REPO:$TAG'
+                }
             }
         }
 
         stage('Deploy') {
             steps {
-                echo 'Đưa dist/ vào thư mục Nginx đang phục vụ'
-                // sh 'rsync -a --delete dist/ /projects/applehousefe/'
+                sh 'docker compose pull'
+                sh 'docker compose up -d'
             }
         }
 
         stage('Verify') {
             steps {
-                echo 'Kiểm tra trang đã lên'
-                // sh 'curl -fsS -o /dev/null http://localhost/'
+                sh 'curl -fsS -o /dev/null --retry 5 --retry-delay 2 --retry-connrefused http://localhost:8088/'
+                sh 'curl -fsS -o /dev/null http://localhost:8088/api/categories'
             }
         }
     }
 
     post {
-        success {
-            echo 'Deploy frontend thành công'
-        }
         failure {
-            echo 'Pipeline frontend thất bại'
+            sh 'docker logs --tail 50 applehouse-fe || true'
         }
     }
 }
