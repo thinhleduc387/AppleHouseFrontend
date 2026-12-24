@@ -1,10 +1,7 @@
-# Virtual environments
-venv
-env
-ENV
-.venv
-
-# Environment variables
+node_modules
+dist
+.git
 .env
-.env.local
-.env.*.local
+.env.*
+Dockerfile
+.dockerignore

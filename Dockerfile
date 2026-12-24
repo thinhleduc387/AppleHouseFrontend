@@ -1,34 +1,18 @@
-# Build stage
-FROM node:18-alpine as build
-
+# build stage
+FROM node:22-alpine AS build
 WORKDIR /app
-
-# Copy package files
 COPY package*.json ./
-
-# Install dependencies
-RUN npm install
-
-# Copy source code
+RUN npm ci
 COPY . .
-
-# Accept build args and set as environment variables for Vite
-ARG VITE_API_URL
-ARG VITE_GOONG_MAP_KEY
-ARG VITE_GOONG_API_KEY
-ENV VITE_API_URL=${VITE_API_URL}
-ENV VITE_GOONG_MAP_KEY=${VITE_GOONG_MAP_KEY}
-ENV VITE_GOONG_API_KEY=${VITE_GOONG_API_KEY}
-
-# Build the application
 RUN npm run build
 
-# Production stage
-FROM nginx:1.23.3
-
-COPY --from=build /app/dist /var/www/applehouse/html
-COPY default-nginx.conf /etc/nginx/conf.d/default.conf
-
+# run stage
+FROM nginx:stable-alpine
+WORKDIR /run
+COPY --from=build /app/dist /usr/share/nginx/html
+COPY nginx.conf /etc/nginx/conf.d/default.conf
+RUN chown -R nginx:nginx /usr/share/nginx/html /var/cache/nginx /etc/nginx/conf.d
+RUN touch /run/nginx.pid
+RUN chown nginx:nginx /run/nginx.pid
+USER nginx
 EXPOSE 80
-
-CMD ["nginx", "-g", "daemon off;"]
