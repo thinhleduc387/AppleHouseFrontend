@@ -1,4 +1,4 @@
-# AppleHouse — frontendd
+# AppleHouse — frontend
 
 React 18 + Vite storefront and admin for AppleHouse. Frontend only: the backend
 lives in `../applehousebe` (Java / Spring Boot).
